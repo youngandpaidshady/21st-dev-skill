@@ -245,3 +245,81 @@ When generating AI Chats components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a AI Chats component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Classic message bubbles (alternating left/right)
+2. Terminal-style monospace log
+3. Card-based message blocks in a single column
+4. Split-screen (user left, AI right)
+5. Threaded conversation with indented replies
+
+### 🎨 Surface Axis
+1. Frosted glass bubbles on dark void background
+2. Outlined message cards with gradient borders
+3. Solid matte bubbles with subtle inner shadows
+4. Holographic shimmer on AI messages
+5. Paper-texture with handwritten font feel
+
+### ⚡ Motion Axis
+1. Messages slide-up with spring from bottom
+2. AI response types character-by-character (typewriter)
+3. Thinking indicator pulses with 3-dot bounce
+4. Message entrance with scale-from-zero pop
+5. Smooth scroll-to-bottom on new message with easing
+
+### 🎭 Mood Axis
+1. Futuristic command center — neon accents, scan-lines
+2. Friendly assistant — rounded bubbles, warm colors, emoji
+3. Corporate professional — clean lines, brand colors only
+4. Cyberpunk terminal — green-on-black, matrix rain background
+5. Minimalist — whisper-thin borders, lots of breathing room
+
+### 🧩 Composition Axis
+1. Full-page chat application
+2. Popover chat widget (bottom-right)
+3. Embedded in a dashboard panel
+4. Slide-out drawer from right edge
+5. Modal dialog overlay
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Void Terminal
+dark (#0a0a0a) background with monospace font. Messages appear as terminal log entries with timestamp prefixes. AI responses type character-by-character with a blinking block cursor. Input area has a '>' prompt prefix with a pulsing green caret.
+
+### Recipe 2: Glass Messenger
+frosted glass message bubbles floating on a gradient mesh background. User messages align right with brand-color tint, AI messages align left with white/10 tint. Each message pops in with scale spring. Typing indicator shows 3 glass dots bouncing in sequence.
+
+### Recipe 3: Neon Thread
+messages stack in a single column with a glowing vertical line connecting them. Each message has a small avatar node on the line. AI messages have animated gradient borders. New messages slide up with a neon trail effect.
+
+### Recipe 4: Paper Chat
+warm cream background (#faf8f5), messages in handwriting-style font on card-stock textured bubbles. Subtle paper fold shadow on each message. Messages fade-drift in from below. Input area styled as a torn-paper edge.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

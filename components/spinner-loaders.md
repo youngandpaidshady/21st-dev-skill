@@ -238,3 +238,81 @@ When generating Spinner Loaders components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Spinner Loaders component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Centered page loader
+2. Inline button spinner
+3. Skeleton screen placeholder
+4. Progress bar (determinate)
+5. Logo/brand animated loader
+
+### 🎨 Surface Axis
+1. Circular spinner with brand-color arc
+2. Dot sequence pulsing
+3. Skeleton shimmer cards
+4. Linear progress bar with gradient
+5. 3D rotating brand logo
+
+### ⚡ Motion Axis
+1. Circular spin with easing (ease-in-out)
+2. 3 dots bounce in sequence
+3. Skeleton shimmer sweeps left-to-right
+4. Progress bar fill with animated gradient
+5. Logo morphs/rotates with spring
+
+### 🎭 Mood Axis
+1. System — clean spinner, minimal
+2. Playful — bouncing dots, colorful
+3. Premium — brand logo animation, smooth
+4. Technical — progress percentage, ETA
+5. Immersive — full-page loading experience
+
+### 🧩 Composition Axis
+1. Page initial load
+2. Button loading state
+3. Data fetch placeholder
+4. Form submission processing
+5. Content lazy-load skeleton
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Arc Spinner
+circular ring (32px) with brand-color arc segment. Rotates with spin animation (1s, ease-in-out). Arc length is 75% of circle. Ring has subtle track in muted color. Available in 3 sizes (sm/md/lg). Used inline or centered.
+
+### Recipe 2: Dot Bounce
+3 circular dots in a row. Each bounces vertically in sequence (200ms stagger). Brand-color fill. Smooth translateY animation with spring. Available in different sizes. Used for 'typing' indicators or loading states.
+
+### Recipe 3: Shimmer Skeleton
+placeholder cards/lines matching content layout shape. Light gray blocks with shimmer gradient sweeping left-to-right continuously. Blocks have rounded corners matching real content. Transitions to real content with crossfade on load.
+
+### Recipe 4: Brand Pulse
+brand logo (or letter mark) pulsing between 0.5 and 1.0 opacity with subtle scale shift (0.95-1.05). Centered on loading page. Below: loading text or progress percentage. Premium, branded loading experience. 2s ease loop.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

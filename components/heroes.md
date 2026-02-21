@@ -304,3 +304,81 @@ When generating Heroes components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Heroes component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Full-viewport centered headline
+2. Split 50/50 (text left, visual right)
+3. Video/shader background with overlay text
+4. Stacked sections with scroll-triggered stages
+5. Asymmetric diagonal composition
+
+### 🎨 Surface Axis
+1. Animated GLSL shader background
+2. Video loop with dark overlay
+3. Gradient mesh with floating blobs
+4. Image hero with parallax layers
+5. Particle field (tsparticles/canvas)
+
+### ⚡ Motion Axis
+1. Headline typewriter or word-flip reveal
+2. Parallax layers on mouse move
+3. Scroll-triggered reveal stages
+4. CTA button magnetic + glow
+5. Background continuously animates (shader/particles)
+
+### 🎭 Mood Axis
+1. SaaS launch — bold headline, sub-text, dual CTAs
+2. Portfolio — name, title, scroll indicator, minimal
+3. Agency — dramatic, full-bleed video, overlay text
+4. Product — 3D mockup, feature badges, conversion
+5. Artistic — experimental layout, shader bg, abstract
+
+### 🧩 Composition Axis
+1. Landing page first fold
+2. Product homepage
+3. Portfolio entry point
+4. Documentation welcome
+5. App marketing page
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Shader Void
+full-viewport with custom GLSL shader background (dark flowing waves). Massive headline (text-7xl) fades up with stagger per word. Sub-text in muted color. Two CTA buttons: primary (gradient + glow) and secondary (outline). Scroll indicator chevron bounces at bottom.
+
+### Recipe 2: Split Product
+left 50%: headline, description, CTA buttons, trust badge row. Right 50%: 3D product mockup with subtle rotation on mouse move. Headline uses gradient text (brand spectrum). Trust badges stagger in. Right visual has glow shadow.
+
+### Recipe 3: Parallax Layers
+full-viewport with 3 parallax layers: background (gradient/image), midground (geometric shapes), foreground (text content). Mouse movement creates depth effect. Headline is text-7xl bold. Mouse-tracking glow spotlight effect on headline.
+
+### Recipe 4: Video Cinematic
+looping video background (muted, poster frame). Dark overlay (black/50). Centered content: announcement badge, headline, description, CTA button. Content reveals with stagger. Video has scanline overlay at 3%. Button has magnetic hover.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

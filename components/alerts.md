@@ -260,3 +260,81 @@ When generating Alerts components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Alerts component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Full-width banner bar
+2. Floating toast-style (top-right corner)
+3. Inline embedded in content flow
+4. Slide-down from top of viewport
+5. Centered modal alert with backdrop
+
+### 🎨 Surface Axis
+1. Frosted glass with colored left border accent
+2. Solid fill with matching icon background circle
+3. Outlined with dashed border and subtle gradient
+4. Translucent overlay with blur background
+5. Dark card with neon-colored icon glow
+
+### ⚡ Motion Axis
+1. Slide-down + fade entrance with spring
+2. Shake animation for error alerts
+3. Progress bar auto-dismiss countdown
+4. Collapse-out exit animation
+5. Pulse glow on critical severity
+
+### 🎭 Mood Axis
+1. System diagnostic — monospace, technical codes
+2. Friendly notification — rounded, emoji icons, warm
+3. Enterprise — clean, corporate iconography
+4. Gaming UI — angular, neon borders, sound-effect ready
+5. Emergency — high contrast, large text, pulsing
+
+### 🧩 Composition Axis
+1. Stacked alert queue (newest on top)
+2. Single persistent banner
+3. Inline form validation message
+4. Overlay blocking interaction
+5. Sidebar notification panel entry
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Neon Alert Bar
+full-width bar with a 2px glowing bottom border in severity color (green/yellow/red). Icon pulses with glow. Text in medium-weight sans-serif. Dismiss button is an X that scales on hover. Auto-dismisses with an animated progress bar underneath.
+
+### Recipe 2: Glass Toast
+floating rounded-2xl card at top-right with backdrop-blur-xl. Colored left border stripe (4px). Icon, title, and description. Slides in from right with spring, exits by collapsing height. Stacks with 8px gaps.
+
+### Recipe 3: Brutal Inline
+no border-radius, 3px solid border in severity color. Full-width within content. Icon is a filled square. Uppercase label. Monospace text. Shakes horizontally twice on mount for errors.
+
+### Recipe 4: Floating Pill
+small rounded-full pill that slides down from viewport top. Centered. Minimal text. Colored dot indicator instead of icon. Auto-dismiss with fade-up after 4 seconds.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

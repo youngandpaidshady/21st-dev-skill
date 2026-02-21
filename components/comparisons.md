@@ -234,3 +234,81 @@ When generating Comparisons components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Comparisons component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Two-column side-by-side
+2. Toggle switch (before/after)
+3. Slider divider (drag to reveal)
+4. Stacked cards with highlight
+5. Table-format feature matrix
+
+### 🎨 Surface Axis
+1. Glass panels on gradient background
+2. Outlined sections with accent headers
+3. Solid dark cards with border-white/10
+4. Image-based before/after
+5. Chart/data visualization comparison
+
+### ⚡ Motion Axis
+1. Slider handle drag with real-time reveal
+2. Toggle switch flips between views
+3. Scroll-triggered side-by-side slide-in
+4. Counter animations for stat comparisons
+5. Highlight pulse on winning values
+
+### 🎭 Mood Axis
+1. Product comparison — feature checkmarks
+2. Before/After — image slider dramatic reveal
+3. Pricing tiers — side by side, highlight best
+4. Data-driven — charts, percentages, counters
+5. Technical — spec tables, detailed metrics
+
+### 🧩 Composition Axis
+1. Pricing page plan comparison
+2. Product page before/after
+3. Feature page competitor matrix
+4. Results showcase improvement stats
+5. Dashboard metric comparison cards
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Drag Reveal
+two images layered with a draggable vertical divider. Drag handle has a grip icon with left/right arrows. Left side clips to divider position. Smooth drag with momentum. Labels 'Before'/'After' at top. Handle glows on hover.
+
+### Recipe 2: Metric Duel
+two cards side by side, each with stats. Better values highlighted in green with upward arrow icon. Numbers count-up animate on scroll enter. Winner card has subtle brand-color border glow. Header labels each side.
+
+### Recipe 3: Toggle Compare
+single area with toggle switch at top. Switch between 'Plan A' and 'Plan B' (or Before/After). Content crossfades with slide transition. Active option label is bold/highlighted. Clean, focused comparison.
+
+### Recipe 4: Feature Matrix
+table-style grid with feature rows. Two+ columns for compared items. Checkmarks (green) and X marks (red/muted). Row striping. Highlighted 'recommended' column with brand-color header + glow. Sticky column headers on scroll.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

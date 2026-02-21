@@ -53,3 +53,81 @@ When generating Backgrounds components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Backgrounds component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Full-viewport fixed background
+2. Section-contained gradient band
+3. Split diagonal (two-tone)
+4. Radial burst from center
+5. Layered parallax strips
+
+### 🎨 Surface Axis
+1. Gradient mesh with 4+ color stops
+2. Noise grain texture (SVG feTurbulence)
+3. Dot matrix repeating pattern
+4. Animated shader (GLSL/Three.js)
+5. Blurred blob shapes floating
+
+### ⚡ Motion Axis
+1. Gradient hue-rotate on slow loop (30s)
+2. Parallax scroll displacement
+3. Floating blob shapes drifting randomly
+4. Noise texture pulsing opacity
+5. Color stops shifting position on mousemove
+
+### 🎭 Mood Axis
+1. Deep space void — near-black with distant star dots
+2. Aurora borealis — flowing green/purple/blue gradients
+3. Corporate clean — subtle light gray gradient
+4. Neon city — pink/cyan/purple gradient mesh
+5. Nature — warm earth tones, organic noise
+
+### 🧩 Composition Axis
+1. Behind hero section
+2. Full-page application backdrop
+3. Card container background
+4. Section divider gradient band
+5. Overlay beneath modals
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Aurora Mesh
+4 large blurred circles (200-400px) in brand colors, absolutely positioned at different corners. Each circle drifts slowly on a random path using CSS keyframes (30-60s duration). Overlapping creates aurora-like color blending. Base is near-black (#050505).
+
+### Recipe 2: Dot Field
+repeating-radial-gradient creating a uniform dot pattern (1px dots, 20px spacing) at 5% opacity on dark background. Dots subtly shift position on scroll (parallax). A gradient overlay fades dots to transparent at edges.
+
+### Recipe 3: Void Grain
+pure black (#000) background with SVG noise filter overlay at 4% opacity. A single radial-gradient spotlight (brand-color at 3% opacity) follows cursor position with lerped delay. Creates a 'living darkness' effect.
+
+### Recipe 4: Shader Waves
+React Three Fiber canvas with custom GLSL fragment shader. Sine-wave displacement of color bands. Colors shift based on time uniform. Renders behind content with pointer-events-none. Fallback: CSS gradient for SSR.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

@@ -235,3 +235,81 @@ When generating Sidebars components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Sidebars component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Fixed left sidebar with main content
+2. Collapsible sidebar (full ↔ icon-only)
+3. Off-canvas drawer sidebar
+4. Split sidebar (sections + content)
+5. Floating sidebar panel
+
+### 🎨 Surface Axis
+1. Glass with border-right-white/10
+2. Solid dark with brand-color accents
+3. Outlined with section dividers
+4. Gradient background sidebar
+5. Transparent overlay sidebar
+
+### ⚡ Motion Axis
+1. Collapse/expand with width spring animation
+2. Menu items stagger-fade on expand
+3. Active indicator slides between items
+4. Sidebar slides from off-canvas with spring
+5. Hover-to-expand from icon-only strip
+
+### 🎭 Mood Axis
+1. Dashboard — data nav, icons + labels, collapsible
+2. Documentation — tree nav, search, section groups
+3. Admin — multi-level, role badges, notifications
+4. Creative — minimal, icon-only default, labels on hover
+5. Social — profile top, feed sections, quick actions
+
+### 🧩 Composition Axis
+1. Application main navigation
+2. Settings page section nav
+3. Documentation sidebar nav
+4. Admin panel navigation
+5. Email/chat folder sidebar
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Collapsible Glass
+frosted-glass sidebar that collapses between full (240px) and icon-only (56px). Collapse button at bottom toggles with spring width animation. Icons always visible, labels fade in/out. Active item has brand-color left indicator bar (slides with spring). Tooltip shows label in collapsed mode.
+
+### Recipe 2: Off-Canvas Drawer
+hidden by default. Hamburger button triggers slide-in from left with spring. Dark overlay backdrop. Sidebar contains: user avatar/name header, nav sections with icons, and footer links. Swipe-to-close on mobile. Clean, mobile-first.
+
+### Recipe 3: Hover Expand
+56px icon-only rail by default. Hovering expands to full width (240px) with spring animation. Labels fade in during expansion. Mouse-leave collapses after 300ms delay. Active item has filled icon. Badge counts on nav items.
+
+### Recipe 4: Split Panel
+sidebar split into two sections: left thin rail (icon buttons for top-level sections) and right panel (sub-navigation for selected section). Selecting a section in left rail swaps right panel content with crossfade. Clean hierarchy.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

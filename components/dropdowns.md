@@ -236,3 +236,81 @@ When generating Dropdowns components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Dropdowns component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Standard select dropdown
+2. Mega dropdown (multi-column)
+3. Command palette (search + results)
+4. Nested sub-menu cascade
+5. Action menu (right-click context)
+
+### 🎨 Surface Axis
+1. Frosted glass panel with border-white/10
+2. Solid dark with subtle shadow
+3. Outlined with selection highlight
+4. Glass with gradient active item
+5. Card-elevated with brand-color accent
+
+### ⚡ Motion Axis
+1. Scale-in from trigger with spring
+2. Items stagger-fade from top
+3. Hover item slides indicator bar
+4. Selection triggers subtle bounce
+5. Exit scale-to-zero toward trigger point
+
+### 🎭 Mood Axis
+1. System menu — compact, keyboard-navigable, clean
+2. Creative — icons, descriptions, colorful grouped
+3. Enterprise — categories, badges, breadcrumbs
+4. Minimal — text only, no icons, tight spacing
+5. Command — search input, shortcut keys, filtered
+
+### 🧩 Composition Axis
+1. Navigation sub-menu
+2. Form select input dropdown
+3. User menu (avatar trigger)
+4. Action/context menu (right-click)
+5. Filter selector dropdown
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Command
+frosted-glass dropdown with search input at top. Results filter in real-time. Items have icon + label + keyboard shortcut. Active item has brand-color left bar indicator. Scale-in spring from trigger. Keyboard navigable with live highlight.
+
+### Recipe 2: Cascade Menu
+primary menu triggers sub-menus on hover. Sub-menus appear to the right with slide-in animation. Each level has frosted glass. Active trail maintains highlight chain. Clean hierarchy with group labels.
+
+### Recipe 3: Context Ring
+right-click context menu appears with radial animation (items fan out from click point). Glass background. Items grouped with separators. Active item has brand-color fill. Typeahead search support.
+
+### Recipe 4: Mega Panel
+wide dropdown (600px+) with multiple columns. Sections grouped by category with bold headers. Icon + title + description per item. Featured item highlighted with gradient card. Enters via scale-Y from top.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

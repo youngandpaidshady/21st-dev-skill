@@ -250,3 +250,81 @@ When generating File Trees components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a File Trees component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Indented tree with toggle arrows
+2. Flat list with breadcrumb path
+3. Multi-pane (Miller columns)
+4. Tree with drag-drop reorder
+5. Grid + list toggle view
+
+### 🎨 Surface Axis
+1. Dark with syntax-highlighted file icons
+2. Outlined with colored indent lines
+3. Glass panel containing tree
+4. Minimal – no borders, indent-only hierarchy
+5. IDE-style with colored file type dots
+
+### ⚡ Motion Axis
+1. Folder expand with spring height + children stagger
+2. File hover highlights entire row
+3. Drag-drop ghost follows cursor
+4. Folder icon morphs open/closed with SVG animation
+5. Scroll indicator pulses at edges for overflow
+
+### 🎭 Mood Axis
+1. IDE — monospace, syntax colors, git status indicators
+2. File manager — thumbnails, size/date columns, actions
+3. Documentation — clean, article structure, search
+4. Minimal — text only, chevron toggles, clean
+5. Creative — emoji folder icons, playful names
+
+### 🧩 Composition Axis
+1. Code editor sidebar
+2. Documentation nav tree
+3. File upload manager
+4. Settings/config tree editor
+5. Component library browser
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: IDE Explorer
+dark panel with monospace file names. Indent guides as vertical dotted lines in brand-color at 20%. Folder arrows rotate with spring on toggle. File icons colored by type (blue: TS, green: SVG, yellow: JSON). Active file has brand-color background highlight. Git status dots (modified: yellow, new: green).
+
+### Recipe 2: Miller Columns
+3-pane side-by-side navigation. Selecting a folder in column 1 shows contents in column 2. Columns slide in from right with spring. Selected item has brand-color background. Breadcrumb path above columns. Clean, macOS-Finder feel.
+
+### Recipe 3: Animated Tree
+collapsible tree where expanding a folder springs open children with staggered fade-in (50ms delay each). Folder icons morph between open/closed states (SVG animation). Hover highlights entire row with subtle background. Collapse reverses the animation.
+
+### Recipe 4: Drag Sort Tree
+tree with drag-and-drop reordering. Drag ghost is semi-transparent version. Drop targets highlight with dashed border. Items reorder with spring animation. Indent lines shift smoothly during move. Visual connector lines between parents and children.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

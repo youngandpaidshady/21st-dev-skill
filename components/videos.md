@@ -250,3 +250,81 @@ When generating Videos components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Videos component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Full-width hero video player
+2. Card-embedded video
+3. Video grid gallery
+4. Background ambient video loop
+5. Inline video with transcript
+
+### 🎨 Surface Axis
+1. Dark player with custom controls
+2. Glass container for video card
+3. Borderless full-bleed video
+4. Rounded card with poster image
+5. Outlined frame with title bar
+
+### ⚡ Motion Axis
+1. Play button pulse on hover
+2. Video fades in on load
+3. Custom controls fade in/out on hover
+4. Progress bar with seek preview
+5. Poster to video crossfade on play
+
+### 🎭 Mood Axis
+1. Cinematic — full-screen, custom controls, dark UI
+2. Product — demo video, clean player, branded
+3. Social — autoplay, muted, inline, compact
+4. Educational — chapters, transcript, playback speed
+5. Background — ambient loop, no controls, atmospheric
+
+### 🧩 Composition Axis
+1. Hero section background
+2. Product demo showcase
+3. Testimonial video section
+4. Tutorial/course video player
+5. Background ambient texture
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Cinematic Player
+dark custom player with rounded-2xl container. Custom control bar: play/pause, progress bar with hover preview, volume, fullscreen. Controls fade in on hover, hide after 2s. Progress bar shows buffer + played. Brand-color accent. Poster image with large centered play button.
+
+### Recipe 2: Ambient Loop
+full-width video background, muted, autoplay, loop. No visible controls. Dark gradient overlay for text readability. Video loads with blur-to-sharp transition. Poster image as fallback. Pointer-events-none (click-through). Sets mood without demanding attention.
+
+### Recipe 3: Card Video
+video embedded in glass card. Poster image with play button overlay. Click: poster fades, video plays. Title and description below video. Like/share actions footer. Card hover lifts. Used in video galleries. Responsive aspect ratio maintained.
+
+### Recipe 4: Gallery Grid
+responsive grid of video thumbnail cards. Each: poster image, play icon overlay, title, duration badge. Click opens modal/lightbox player (full-size). Thumbnails stagger-in on scroll. Hover: slight zoom on poster. Duration badge top-right corner.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

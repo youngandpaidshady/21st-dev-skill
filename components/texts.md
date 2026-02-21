@@ -53,3 +53,81 @@ When generating Texts components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Texts component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Heading hierarchy (h1-h6)
+2. Paragraph body text
+3. Animated text reveal
+4. Code/monospace text block
+5. Gradient text display
+
+### 🎨 Surface Axis
+1. Gradient fill text (CSS background-clip)
+2. Solid brand-color headings
+3. Matte body text with line-height 1.6
+4. Text with subtle text-shadow glow
+5. Outlined/stroke text (no fill)
+
+### ⚡ Motion Axis
+1. Typewriter character-by-character reveal
+2. Word-by-word fade-up stagger
+3. Letter-by-letter spring entrance
+4. Text blur-in from 20px to 0
+5. Gradient hue-shift animation on text
+
+### 🎭 Mood Axis
+1. Editorial — serif, elegant, sophisticated spacing
+2. Technical — monospace, precise, code-like
+3. Bold branding — oversized, gradient, all-caps
+4. Minimal — thin weight, generous spacing, quiet
+5. Playful — variable sizes, colorful, animated
+
+### 🧩 Composition Axis
+1. Hero headline
+2. Section titles
+3. Body copy paragraphs
+4. Code snippets inline
+5. Brand statement
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Gradient Headline
+large heading (text-5xl to text-7xl) with CSS gradient text (background-clip: text). Gradient shifts through brand spectrum. Optional: gradient animates slowly (translate background-position). Bold weight. Used for hero headlines and section titles.
+
+### Recipe 2: Stagger Words
+sentence where each word fades up individually with stagger delay (80ms per word). Uses Framer Motion with variants. Words start at opacity:0 y:20px and animate to opacity:1 y:0. Scroll-triggered or on mount. Impactful for important headlines.
+
+### Recipe 3: Typewriter
+text reveals character by character with a blinking cursor at the end. Cursor blinks at 500ms interval. Text appears at configurable speed. Optional: multiple strings that type, pause, delete, and type next (TypeIt style). Monospace or sans-serif.
+
+### Recipe 4: Blur Reveal
+text starts with blur(12px) and opacity:0. On scroll/mount, transitions to blur(0) and opacity:1 over 800ms with ease-out. Entire block reveals together. Subtle, premium effect. Can be combined with y-translate for drift-in.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

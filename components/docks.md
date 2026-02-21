@@ -241,3 +241,81 @@ When generating Docks components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Docks component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Bottom-center horizontal dock
+2. Side rail vertical dock
+3. Floating pill dock
+4. Auto-hide dock (slide-out on hover edge)
+5. Corner cluster dock
+
+### 🎨 Surface Axis
+1. Frosted glass bar with border-white/10
+2. Solid dark panel with inner glow
+3. Individual glass icon containers
+4. Outlined capsule shape
+5. Gradient mesh background dock
+
+### ⚡ Motion Axis
+1. macOS-style magnification on hover proximity
+2. Icon pop-up spring on hover
+3. Dock auto-shows on mouse near edge
+4. Active icon bounce animation
+5. Tooltip floats above on hover delay
+
+### 🎭 Mood Axis
+1. macOS — magnification, reflections, glass
+2. Minimal — thin bar, no magnification, clean
+3. Gaming — neon icons, pulse on notification
+4. Productivity — grouped sections with dividers
+5. Creative — irregular spacing, playful bounce
+
+### 🧩 Composition Axis
+1. Application launcher bar
+2. Quick action toolbar
+3. Navigation primary rail
+4. Media player controls bar
+5. Chat app quick-switch panel
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: macOS Magnify
+horizontal glass bar bottom-center. Icons magnify on cursor proximity (scale increases closer to cursor). Spring physics on scale changes. Active icon has indicator dot below. Frosted background with border-white/10. Tooltip above on hover.
+
+### Recipe 2: Floating Pill
+pill-shaped glass dock floating bottom-center with margin. 6-8 icon buttons. Hover: icon lifts Y -4px with spring. Active: brand-color dot underneath. Dock itself has subtle shadow-bloom. Icons are Lucide or custom SVG.
+
+### Recipe 3: Auto-Rail
+vertical dock on left edge, hidden off-screen. Mouse approaching left edge triggers slide-in with spring. Icons stacked vertically. Active icon has brand-color background fill. Hover: tooltip pops right. Auto-hides after 2s no hover.
+
+### Recipe 4: Gaming Bar
+horizontal dock with neon border glow (brand color). Icons have individual glow on hover. Notification icons pulse with count badge. Transparent dark background. Icons are slightly larger than typical. Scanline overlay at 3%.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

@@ -234,3 +234,81 @@ When generating Hooks components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Hooks component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Code block example with result
+2. Hook signature card with params
+3. Side-by-side (usage + demo preview)
+4. Tabbed (code / demo / docs)
+5. List of hook cards
+
+### 🎨 Surface Axis
+1. Dark code-editor card
+2. Glass card with syntax highlighting
+3. Terminal-style monospace panel
+4. Clean card with code + description
+5. IDE-themed with line numbers
+
+### ⚡ Motion Axis
+1. Code typewriter effect on mount
+2. Result value animates on change
+3. Copy button: checkmark morph on click
+4. Tab switch with crossfade
+5. Hook demo: live preview updates
+
+### 🎭 Mood Axis
+1. Developer — syntax-highlighted, precise, technical
+2. Educational — step-by-step, annotated, beginner-friendly
+3. Showcase — big demo, minimal code, impressive result
+4. Utility — compact card, copy button, essentials only
+5. Interactive — adjust params, see result live
+
+### 🧩 Composition Axis
+1. Documentation page utility section
+2. Library showcase page
+3. Playground/sandbox environment
+4. Blog post code example
+5. Component library hook docs
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Code Card
+dark (#0d0d0d) card with syntax-highlighted hook code. Line numbers in muted color left rail. Copy button top-right with click: icon morphs to checkmark for 2s. Card has subtle border-white/5. Title badge above code. Code reveals via typewriter effect on scroll-in.
+
+### Recipe 2: Live Playground
+split card: left has editable code (textarea styled as editor), right shows live result preview. Changing params updates result in real-time. Glass card container. Params have slider inputs for numeric values. Result animates on change.
+
+### Recipe 3: Hook Gallery
+grid of hook cards. Each card: hook name in mono, one-line description, code snippet preview (3-4 lines), 'Copy' and 'Docs' buttons. Cards hover-lift. Stagger-in on scroll. Grouped by category (State, Effect, UI, Utility).
+
+### Recipe 4: Interactive Demo
+centered card with large visual demo of the hook in action (e.g., useMousePosition shows coordinate readout following cursor). Below demo: the hook code. Params adjustable via controls. Responsive, engaging, 'wow' factor.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

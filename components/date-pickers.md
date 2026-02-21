@@ -244,3 +244,81 @@ When generating Date Pickers components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Date Pickers component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Single date input with calendar dropdown
+2. Date range dual input
+3. Inline always-visible calendar
+4. Week picker strip
+5. Month/year only selector
+
+### 🎨 Surface Axis
+1. Glass dropdown on dark background
+2. Outlined calendar with brand-color selected
+3. Minimal flat with hover highlights
+4. Card-elevated with shadow
+5. Frosted pill input with glass dropdown
+
+### ⚡ Motion Axis
+1. Dropdown springs in with scale from input
+2. Date selection pops with micro-bounce
+3. Month transition slides left/right
+4. Input text morphs to formatted date
+5. Calendar cells stagger-in by row
+
+### 🎭 Mood Axis
+1. Dashboard — compact, data-focused
+2. Booking — range-centric, date highlighting
+3. Minimal — iOS-style wheel/picker feel
+4. Enterprise — ISO format, week numbers visible
+5. Playful — emoji for special dates, colorful
+
+### 🧩 Composition Axis
+1. Form field date input
+2. Filter bar date range
+3. Booking date selector
+4. Event creation dialog
+5. Dashboard date filter
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Date
+frosted-glass input pill. Click opens glass dropdown calendar with backdrop-blur-xl. Selected date has brand-color ring + glow. Month arrows spring animate. Calendar springs in from input anchor point with scale. Today has pulsing dot.
+
+### Recipe 2: Range Sweep
+dual date input for start/end. Calendar shows range with gradient fill between dates. Dragging either end updates in real-time. Range dates glow subtly. Input displays formatted 'Jan 12 - Jan 18'.
+
+### Recipe 3: Inline Planner
+always-visible calendar embedded in a card. Selected date highlights with brand fill + lift. Events shown as colored dots below date numbers. Navigate months via swipe gesture or arrows with slide transition.
+
+### Recipe 4: Wheel Selector
+iOS-style scrolling drum picker for day/month/year in three columns. Snap scroll physics. Selected row centered and enlarged. Backdrop fades above and below center. Haptic-style visual feedback.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

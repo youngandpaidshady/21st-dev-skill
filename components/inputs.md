@@ -263,3 +263,81 @@ When generating Inputs components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Inputs component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Standard labelled input
+2. Floating label input
+3. Input with icon prefix/suffix
+4. Search input with results dropdown
+5. Input group (multiple fields inline)
+
+### 🎨 Surface Axis
+1. Dark with glow border on focus
+2. Outlined with brand-color focus ring
+3. Underline-only (material style)
+4. Glass with backdrop-blur
+5. Solid fill with no border
+
+### ⚡ Motion Axis
+1. Label floats up on focus with spring
+2. Focus: border color transitions + glow
+3. Error: shake animation + red border
+4. Character count animates
+5. Clear button: X icon fades in when input has value
+
+### 🎭 Mood Axis
+1. Clean modern — floating label, validation inline
+2. Terminal — monospace, green caret, dark bg
+3. Material — underline, floating label, ripple
+4. Minimal — no border, underline only, spare
+5. Premium — glass, glow focus, brand accent
+
+### 🧩 Composition Axis
+1. Form text input
+2. Search bar
+3. Chat message input
+4. Login email/password
+5. Filter/tag input
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Float Glass
+frosted-glass input with backdrop-blur. Label starts as placeholder, floats above on focus with spring animation. Focus: brand-color border glow (0 0 0 2px). Unfocused with value: label stays floated in text-xs. Error: red border + shake + error message below.
+
+### Recipe 2: Neon Terminal
+dark background (#0a0a0a) input with monospace font. Green caret blinks. No border, just a subtle bottom glow line (green/brand). Focus: glow intensifies. Prefix '>' character. Autocomplete dropdown styled as terminal output.
+
+### Recipe 3: Search Command
+rounded-full input with search icon left and keyboard shortcut badge right (⌘K). Focus: expands width + shows results dropdown below. Results dropdown is glass with stagger-in items. Clear button (X) appears when input has value. Full command-palette upgrade path.
+
+### Recipe 4: Tagged Input
+input that converts typed text to tag chips on Enter/comma. Tags are rounded pills with remove X. Tags enter with spring-scale animation. Remove with collapse-out animation. Input auto-resizes. Tag overflow wraps to new line.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

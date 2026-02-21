@@ -267,3 +267,81 @@ When generating Popovers components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Popovers component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Anchored tooltip-style panel
+2. Multi-section panel with header/body/footer
+3. Popover with form content
+4. Popover with list/menu content
+5. Nested popover chain
+
+### 🎨 Surface Axis
+1. Frosted glass with border-white/10
+2. Solid dark with subtle shadow
+3. Outlined card with arrow pointer
+4. Glass with gradient accent border
+5. Dark with brand-color header bar
+
+### ⚡ Motion Axis
+1. Scale-in from anchor point with spring
+2. Content stagger-fade on open
+3. Arrow points to trigger (positioned dynamically)
+4. Exit: scale-to-zero toward trigger
+5. Open/close with AnimatePresence
+
+### 🎭 Mood Axis
+1. Informational — text content, learn-more
+2. Interactive — form fields, action buttons
+3. Menu — list of options, clickable items
+4. Rich preview — image/meta preview card
+5. Minimal — small text tip, narrow width
+
+### 🧩 Composition Axis
+1. User profile preview on avatar hover
+2. Color picker or date selector
+3. Share/social options panel
+4. Filter options panel
+5. Help/context information tooltip
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Preview
+frosted-glass popover that appears on hover. Scale-in from trigger origin with spring. Contains: avatar, name, bio snippet, action button. Arrow pointer in matching glass style. Positioned dynamically to stay in viewport. Exit with scale-down.
+
+### Recipe 2: Action Panel
+popover with header (title + close X), body (action list items with icons), and footer (secondary action). Glass surface. Opens on click with spring scale. Items have hover highlight. Keyboard navigable (arrow keys, Escape close).
+
+### Recipe 3: Form Popover
+popover containing a compact form (2-3 fields). Appears on button click. Glass surface. Inputs have focus glow. Submit button at bottom. Success: popover closes + toast notification. Spring entrance from anchor.
+
+### Recipe 4: Nested Info
+informational popover with rich content: heading, paragraph, inline link that opens another popover. Chain of popovers. Each positioned to not overlap parent. Clean hierarchy. Used for progressive disclosure of complex info.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

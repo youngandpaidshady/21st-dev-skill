@@ -1,8 +1,20 @@
 const fs = require('fs');
 const path = require('path');
 
-const RAW_DIR = path.join(__dirname, 'raw_prompts');
-const COMP_DIR = path.join(__dirname, 'components');
+const RAW_DIR = path.join(__dirname, '..', 'resources', 'raw_prompts');
+const COMP_DIR = path.join(__dirname, '..', 'components');
+
+// ─── Load Generative DNA data from batch files ───
+const { DNA: DNA_1, CHAOS_MODIFIERS_GLOBAL } = require('./generative-dna.js');
+const { DNA_2 } = require('./generative-dna-2.js');
+const { DNA_3 } = require('./generative-dna-3.js');
+const { DNA_4 } = require('./generative-dna-4.js');
+const { DNA_5 } = require('./generative-dna-5.js');
+const { DNA_6 } = require('./generative-dna-6.js');
+const { DNA_7 } = require('./generative-dna-7.js');
+
+// Merge all DNA batches into a single lookup
+const GENERATIVE_DNA = Object.assign({}, DNA_1, DNA_2, DNA_3, DNA_4, DNA_5, DNA_6, DNA_7);
 
 // ─── Component name mapping from components.txt ───
 const COMPONENT_MAP = {
@@ -450,7 +462,53 @@ function generateSkillFile(slug, componentInfo, prompts) {
     md += `2. **Layer composition** — combine background effects, surface treatments, and interaction layers\n`;
     md += `3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations\n`;
     md += `4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement\n`;
-    md += `5. **Production-ready** — TypeScript strict, accessible, responsive, performant\n`;
+    md += `5. **Production-ready** — TypeScript strict, accessible, responsive, performant\n\n`;
+
+    // ═══ NEW: Section 9: Generative DNA ═══
+    const dna = GENERATIVE_DNA[slug];
+    if (dna) {
+        md += `---\n\n`;
+        md += `## 9. 🧬 Generative DNA — Randomization Matrix\n\n`;
+        md += `> **How to use:** When generating a ${name} component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.\n\n`;
+
+        const axes = [
+            { key: 'layout', label: 'Layout Axis', emoji: '📐' },
+            { key: 'surface', label: 'Surface Axis', emoji: '🎨' },
+            { key: 'motion', label: 'Motion Axis', emoji: '⚡' },
+            { key: 'mood', label: 'Mood Axis', emoji: '🎭' },
+            { key: 'composition', label: 'Composition Axis', emoji: '🧩' },
+        ];
+
+        for (const axis of axes) {
+            if (dna[axis.key] && dna[axis.key].length > 0) {
+                md += `### ${axis.emoji} ${axis.label}\n`;
+                dna[axis.key].forEach((item, i) => {
+                    md += `${i + 1}. ${item}\n`;
+                });
+                md += `\n`;
+            }
+        }
+
+        // Section 10: Spawn Recipes
+        if (dna.spawnRecipes && dna.spawnRecipes.length > 0) {
+            md += `## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints\n\n`;
+            md += `> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.\n\n`;
+            dna.spawnRecipes.forEach((recipe, i) => {
+                const [title, ...descParts] = recipe.split(' — ');
+                const desc = descParts.join(' — ');
+                md += `### Recipe ${i + 1}: ${title}\n`;
+                md += `${desc}\n\n`;
+            });
+        }
+
+        // Section 11: Chaos Modifiers
+        md += `## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers\n\n`;
+        md += `> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.\n\n`;
+        CHAOS_MODIFIERS_GLOBAL.forEach((mod, i) => {
+            md += `${i + 1}. **${mod.split(' — ')[0]}** — ${mod.split(' — ')[1] || ''}\n`;
+        });
+        md += `\n`;
+    }
 
     return md;
 }

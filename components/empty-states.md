@@ -229,3 +229,81 @@ When generating Empty States components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Empty States component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Centered icon + text stack
+2. Illustration + headline + CTA
+3. Full-page empty state
+4. Inline empty card
+5. Split (illustration left, text right)
+
+### 🎨 Surface Axis
+1. Subtle gradient background with centered content
+2. Dashed border container (drop zone feel)
+3. Glass card on dark background
+4. Outlined container with muted palette
+5. Full-bleed illustration background
+
+### ⚡ Motion Axis
+1. Illustration floats with gentle bob animation
+2. Text fades in staggered after illustration
+3. CTA button springs in last
+4. Dashed border animates marching-ants style
+5. Parallax layers in illustration on mouse move
+
+### 🎭 Mood Axis
+1. Friendly — cute illustration, warm text, helpful CTA
+2. Minimal — icon, one line, subtle
+3. Onboarding — instructional, numbered steps
+4. Error state — muted, recovery action offered
+5. Creative — animated character, playful message
+
+### 🧩 Composition Axis
+1. Table/list with no data yet
+2. Search with zero results
+3. Inbox with no messages
+4. Dashboard new user first visit
+5. File browser empty folder
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Floating Ghost
+centered stack with a large (120px) semi-transparent icon that bobs gently (translateY ±8px, 3s loop). Below: headline in muted text, helpful description, and primary CTA button. Button springs in 200ms after text. Clean, calming.
+
+### Recipe 2: Dashed Drop Zone
+dashed border rounded-xl container with marching-ants animation. Centered upload icon + 'Drop files here or click to browse' text. Hover: border turns brand-color solid, background tints. Drag-over: scale 1.02 + glow. Looks interactive.
+
+### Recipe 3: Onboard Steps
+empty state as an onboarding card. 3 numbered steps with icon + instruction. Steps stagger-in on mount. First incomplete step is highlighted. Completion progress indicator at top. CTA: 'Get Started' at bottom.
+
+### Recipe 4: Illustrated Story
+custom SVG illustration (abstract shapes forming a scene). Illustration layers parallax on mouse move. Headline below animation. Brand-color CTA button. Everything fades in with stagger. Premium, not generic.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

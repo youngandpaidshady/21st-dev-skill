@@ -259,3 +259,81 @@ When generating Notifications components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Notifications component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Toast stack (top-right corner)
+2. Bell icon with dropdown panel
+3. Full-width banner notification
+4. Inline notification card
+5. Floating bubble notification
+
+### 🎨 Surface Axis
+1. Glass with colored left border accent
+2. Solid dark card with icon circle
+3. Outlined with status color border
+4. Gradient background matching severity
+5. Minimal text-only with dismiss
+
+### ⚡ Motion Axis
+1. Slide in from right with spring
+2. Stack reorder with layout animation
+3. Auto-dismiss with progress bar
+4. Bell icon shakes on new notification
+5. Dismiss: collapse height + fade
+
+### 🎭 Mood Axis
+1. System — clean, icons, timestamps, grouped
+2. Social — avatar, action text, interactive buttons
+3. Alert — urgent, prominent, action-required
+4. Subtle — toast, auto-dismiss, unobtrusive
+5. Rich — image preview, action buttons, expandable
+
+### 🧩 Composition Axis
+1. App-wide notification system
+2. Form validation feedback
+3. System status updates
+4. Social activity feed
+5. Chat message alerts
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Toast Stack
+notifications appear top-right as frosted-glass cards. Slide in from right with spring. Stack with 8px gaps, newest on top. Auto-dismiss with animated progress bar (brand-color). Dismiss X hover glow. Icons by type (info/success/warning/error). Sound-ready.
+
+### Recipe 2: Bell Dropdown
+bell icon in navbar. Red count badge (bounces on increment). Click: glass dropdown panel with notification list. Items: avatar + text + timestamp. Unread items have brand-color left bar. Mark all read button. Stagger-in animation.
+
+### Recipe 3: Inline Alert
+notification card embedded in content. Colored left border (4px) by severity. Icon + title + description. Action buttons (primary/secondary). Dismissible. Entrance: fade + slideY. Close: collapse height smoothly.
+
+### Recipe 4: Bubble Pop
+circular bubble notification that floats up from bottom-right. Pops in with spring scale. Shows avatar + count or icon. Click: expands to full notification card. Auto-shrinks back after 5s. Playful, attention-grabbing.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

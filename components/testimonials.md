@@ -258,3 +258,81 @@ When generating Testimonials components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Testimonials component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Card grid (2-3 columns)
+2. Single testimonial spotlight
+3. Carousel slider
+4. Masonry wall
+5. Quote + avatar inline strip
+
+### 🎨 Surface Axis
+1. Glass cards on gradient background
+2. Solid dark cards with quote marks
+3. Outlined cards with avatar header
+4. Full-bleed image background with overlay
+5. Clean white cards with shadow
+
+### ⚡ Motion Axis
+1. Cards stagger-in on scroll
+2. Carousel auto-rotates with crossfade
+3. Quote marks float in before text
+4. Avatar pops in with spring
+5. Star rating fills in sequentially
+
+### 🎭 Mood Axis
+1. Premium — dark, large quote, subtle, one at a time
+2. Social proof — many small cards, volume over size
+3. Personal — large avatar, name/role, detailed quote
+4. Enterprise — company logos, role titles, formal
+5. Creative — photo backgrounds, overlay text, editorial
+
+### 🧩 Composition Axis
+1. Homepage social proof section
+2. Product page reviews
+3. Landing page trust block
+4. Case study page header
+5. About page team testimonials
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Wall
+3-column masonry grid of glass testimonial cards. Each: large open-quote glyph (brand-color, 48px), quote text, avatar + name + role footer. Cards stagger-in on scroll viewport enter. Hover: card lifts with shadow bloom. Star rating below quote. Varied card heights create masonry effect.
+
+### Recipe 2: Spotlight Rotator
+single large testimonial, centered. Auto-rotates every 6s with crossfade transition. Large avatar (64px), name, role, company logo. Quote in text-xl italic. Navigation dots below. Pause on hover. Brand-color accent line above quote. Premium, focused.
+
+### Recipe 3: Logo Strip
+horizontal scrolling strip of company logos. Below each logo: one short testimonial sentence. Infinite ticker scroll. Hover pauses and shows full testimonial in popover above. Clean, volume-focused social proof.
+
+### Recipe 4: Video Testimonials
+grid of cards where each contains a video thumbnail with play button overlay. Click: modal opens with video player. Name + role below video. Play button has brand-color glow. Cards stagger-in. Engaging, high-trust format.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

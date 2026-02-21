@@ -252,3 +252,81 @@ When generating Shaders components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Shaders component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Full-viewport background shader
+2. Card-contained shader effect
+3. Section divider shader strip
+4. Interactive shader responding to mouse
+5. Shader as image/texture generator
+
+### 🎨 Surface Axis
+1. GLSL fragment shader on Three.js plane
+2. CSS-only animated gradient approximation
+3. Canvas 2D noise/particle field
+4. WebGL post-processing effects
+5. SVG filter-based shader simulation
+
+### ⚡ Motion Axis
+1. Time-based continuous animation (uniform float)
+2. Mouse position influences shader (uniform vec2)
+3. Scroll position maps to shader param
+4. Audio-reactive shader visualizer
+5. Color palette shifts over time
+
+### 🎭 Mood Axis
+1. Deep space — black, distant particles, void
+2. Aurora — flowing color bands, ethereal
+3. Ocean — wave displacement, deep blue
+4. Neon — bright colors, high contrast, cyberpunk
+5. Organic — noise-based, earth tones, natural flow
+
+### 🧩 Composition Axis
+1. Hero section background
+2. Ambient page background
+3. Card surface texture
+4. Loading screen visual
+5. Interactive art piece
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Flow Field
+GLSL fragment shader with Perlin noise-based flow field. Dark background (#050505) with brand-color particles following flow vectors. Time uniform creates continuous drift. Mouse position creates attraction/repulsion. Renders on Three.js fullscreen quad. Fallback: dark gradient for SSR.
+
+### Recipe 2: Aurora Bands
+sine-wave color bands flowing horizontally across screen. Colors interpolate through brand palette. Movement controlled by time uniform. Subtle noise displacement adds organic feel. Low brightness (max 30%) to keep content readable. Full-viewport background.
+
+### Recipe 3: Noise Grain
+simple but effective: base dark color with animated Perlin noise at very low opacity (3-5%). Noise scrolls slowly upward. Creates living, breathing background texture. Can be CSS-only with SVG feTurbulence + animation. Lightweight, universal.
+
+### Recipe 4: Mesh Gradient
+Weber-style color mesh with 4-6 gradient control points. Points drift slowly on circular paths. Colors blend smoothly between points. Blur and saturation create dreamy effect. Full canvas. Colors from brand palette. Mouse proximity influences nearest point.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

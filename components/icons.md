@@ -244,3 +244,81 @@ When generating Icons components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Icons component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Icon grid browser
+2. Icon + label pair inline
+3. Icon button circular
+4. Icon in badge/chip context
+5. Icon animation showcase
+
+### 🎨 Surface Axis
+1. Filled circle/square background
+2. Outlined (stroke-only icons)
+3. Gradient-filled icon shapes
+4. Glass container for icon
+5. Icon with colored shadow
+
+### ⚡ Motion Axis
+1. Hover: icon rotates/bounces/morphs
+2. Entrance: icons stagger pop-in
+3. Click: icon morphs to alternate state
+4. Loading: icon spins continuously
+5. Hover: icon line-draws (stroke animation)
+
+### 🎭 Mood Axis
+1. System — clean outlined, mono weight, precise
+2. Brand — filled, custom colors, on-brand shapes
+3. Playful — bouncy, colorful, oversized
+4. Technical — thin-line, monospace labels, compact
+5. Abstract — artistic shapes, creative animations
+
+### 🧩 Composition Axis
+1. Navigation menu item prefix
+2. Feature card icon header
+3. Button icon left/right slot
+4. Status indicator icon
+5. Empty state illustration icon
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Draw Icon
+outlined icon that draws itself on mount via SVG stroke-dashoffset animation. Each path segment draws in sequence (staggered). Hover replays the draw animation. Clean, technical, precise feel.
+
+### Recipe 2: Morph Toggle
+two-state icon (hamburger↔close, play↔pause). States morph between each other using SVG path interpolation. Spring physics on the transition. Used as interactive toggles.
+
+### Recipe 3: Icon Grid Browser
+searchable grid of icons. Filter by name/tag. Icons in a responsive grid. Hover: icon lifts + shows name tooltip. Click: copies component code. Glass search input at top. Icons stagger-in on filter change.
+
+### Recipe 4: Glow Icon Button
+circular button (40px) containing a single icon. Default: muted color. Hover: icon turns brand-color + container gets subtle glow shadow. Active: scale 0.95. Used for toolbar actions. Multiple sizes via size prop.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

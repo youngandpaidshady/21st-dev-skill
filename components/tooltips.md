@@ -53,3 +53,81 @@ When generating Tooltips components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Tooltips component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Floating above trigger
+2. Floating below trigger
+3. Side-anchored (left/right)
+4. Multi-line content tooltip
+5. Rich tooltip with card-style content
+
+### 🎨 Surface Axis
+1. Frosted glass with border-white/10
+2. Solid dark with arrow pointer
+3. Brand-color background with white text
+4. Glass with gradient accent border
+5. Outlined card with subtle shadow
+
+### ⚡ Motion Axis
+1. Pop in with scale spring from anchor
+2. Fade in with 200ms delay
+3. Slide in from anchor direction (top/bottom/left/right)
+4. Content staggers in (icon → label → description)
+5. Exit: scale to zero toward anchor point
+
+### 🎭 Mood Axis
+1. System — small text tip, clean, functional
+2. Rich preview — larger card with metadata/image
+3. Keyboard shortcut — small pill, shortcut key label
+4. Contextual help — icon + description, learn-more link
+5. Status — colored by state, minimal text
+
+### 🧩 Composition Axis
+1. Icon button hover label
+2. Truncated text full reveal
+3. Keyboard shortcut hint
+4. Form field help text
+5. Navigation item description
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Whisper
+small frosted-glass tooltip with backdrop-blur-md. Appears on hover after 200ms delay. Positioned dynamically to stay in viewport. Arrow pointer in matching glass style. Text in text-xs. Spring-scale entrance from anchor. Exit with quick fade. Border-white/10.
+
+### Recipe 2: Rich Preview
+larger tooltip card appearing on hover. Contains: icon, title, description, optional action link. Glass surface. Content staggers in (icon first, text follows). Used for complex hover previews. Keyboard accessible (focus-triggered). Max-width 280px.
+
+### Recipe 3: Shortcut Pill
+tiny pill-shaped tooltip (rounded-full, ~24px height) showing keyboard shortcut (e.g., '⌘K'). Monospace text. Muted background. Appears instantly on hover. Used next to menu items and action buttons. Minimal, functional.
+
+### Recipe 4: Status Tip
+tooltip with colored dot indicator (green/yellow/red) + status text. Dot pulses for active states. Used on avatar status dots, system indicators. Glass surface. Arrow pointer. Quick fade-in entrance. Small, informative.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

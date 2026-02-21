@@ -241,3 +241,81 @@ When generating Radio Groups components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Radio Groups component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Vertical list of radio items
+2. Horizontal button group
+3. Card-select radio (entire card is option)
+4. Segmented control bar
+5. Visual option picker (image + label)
+
+### 🎨 Surface Axis
+1. Custom circle indicator with brand-color fill
+2. Button-style toggle group
+3. Glass card options
+4. Outlined cards with active brand border
+5. Minimal dot indicator only
+
+### ⚡ Motion Axis
+1. Indicator fill scales from center with spring
+2. Active card lifts + brand border transitions
+3. Segmented slider moves between options
+4. Check icon pops in with bounce
+5. Card options hover with subtle lift
+
+### 🎭 Mood Axis
+1. Form standard — clean circles, label right
+2. Pricing — card options, feature details each
+3. Settings — segmented control, compact, efficient
+4. Creative — image thumbnails as options
+5. Survey — large buttons, easy tap targets
+
+### 🧩 Composition Axis
+1. Form option selection
+2. Plan/tier selector
+3. Settings preference choice
+4. Filter mode switcher
+5. Survey/quiz answer picker
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Spring Dot
+custom radio with animated indicator dot. On select: dot scales from 0 to full size with spring overshoot. Outer ring in muted border, fills with brand-color on select. Label and optional description right. Clean, satisfying micro-interaction.
+
+### Recipe 2: Card Selector
+each option is a glass card with icon, title, description. Selected card gets brand-color border + subtle background tint + check badge corner. Unselected: muted border. Cards hover-lift. Used for plan or feature selection.
+
+### Recipe 3: Segmented Bar
+pill-shaped bar with options as segments. Active segment has brand-color background pill that slides between options (layoutId animation). Text contrast adjusts. Spring physics on slide. Compact, app-like control.
+
+### Recipe 4: Visual Picker
+grid of image-thumbnail options. Each: image, label below. Selected: brand-color ring glow + check overlay. Unselected: muted border. Hover: lift + enlarge preview. Used for theme/color/avatar selection.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

@@ -209,3 +209,81 @@ When generating Checkboxes components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Checkboxes component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Standard label-right checkbox
+2. Card-select (entire card is checkbox)
+3. Checkbox group vertical list
+4. Checkbox group horizontal chips
+5. Checkbox with nested description
+
+### 🎨 Surface Axis
+1. Rounded square with brand-color fill
+2. Circular toggle (radio-style)
+3. Outlined with animated SVG checkmark
+4. Frosted glass container
+5. Solid dark with glow on checked
+
+### ⚡ Motion Axis
+1. SVG checkmark draws on with stroke-dashoffset
+2. Spring scale pop on check (1.0 → 1.2 → 1.0)
+3. Background color fills from center outward
+4. Label text strike-through animation on check
+5. Bounce of checkbox container on state change
+
+### 🎭 Mood Axis
+1. Minimal system — small, clean, no fuss
+2. Playful — large, round, colorful, bouncy
+3. Task management — strikethrough text, completion feel
+4. Enterprise form — precise, label-heavy, grouped
+5. Creative — custom SVG marks (star, heart, etc.)
+
+### 🧩 Composition Axis
+1. Form field in settings page
+2. Todo list item toggle
+3. Multi-select filter options
+4. Permission/consent checklist
+5. Feature comparison check column
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Draw Check
+rounded-md checkbox with SVG checkmark that draws itself on via stroke-dashoffset animation (300ms). Background fills with brand-color via scale transition from center. Unchecking reverses both animations. Spring bounce of container on change.
+
+### Recipe 2: Card Select
+entire card becomes selectable checkbox. Checked state: brand-color border + subtle background tint + check icon in corner. Uncheck: default border. Card lifts on hover. Clean for multi-select product choices.
+
+### Recipe 3: Glow Toggle
+dark checkbox with no border. Checked state: box fills with brand color AND emits box-shadow glow. Checkmark appears via scale-in. Glow pulses once on initial check. Unchecked shows subtle inner-shadow.
+
+### Recipe 4: Strikethrough Task
+checkbox next to task text. On check: checkmark draws SVG path, text animates strikethrough from left to right, text fades to 50% opacity. Spring physics on the checkbox scale. Satisfying 'completion' feel.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

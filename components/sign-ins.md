@@ -258,3 +258,81 @@ When generating Sign Ins components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Sign Ins component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Centered card form
+2. Split screen (form left, visual right)
+3. Full-page form with background
+4. Modal/dialog sign-in
+5. Step-by-step progressive sign-in
+
+### 🎨 Surface Axis
+1. Glass card on gradient mesh background
+2. Dark card with brand-color accents
+3. Clean white card with shadow
+4. Image background with overlay form
+5. Minimal borderless form
+
+### ⚡ Motion Axis
+1. Card springs in on page load
+2. Input labels float up on focus
+3. Submit button loading state animation
+4. Social login buttons stagger-in
+5. Success: form morphs to welcome message
+
+### 🎭 Mood Axis
+1. Premium — dark, glass card, minimal fields
+2. Corporate — logo, brand colors, SSO options
+3. Social — social login prominent, form secondary
+4. Minimal — email only first, password step 2
+5. Creative — unique layout, animated background
+
+### 🧩 Composition Axis
+1. Standalone login page
+2. Modal popup from nav
+3. Embedded in settings page
+4. Onboarding first step
+5. Marketing page gated content
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Portal
+centered frosted-glass card on gradient mesh background. Logo at top. Email + password inputs with floating labels. Submit button with gradient + loading spinner state. Divider: 'or continue with'. Social login buttons (Google, GitHub) as outlined buttons. 'Forgot password?' link below. Card springs in on mount.
+
+### Recipe 2: Split Cinematic
+left half: sign-in form on dark background with brand-color accents. Right half: full-bleed image or animated shader. Form card has glass surface. Inputs glow on focus. Submit button has magnetic hover. Social options below. Right visual parallaxes on mouse move.
+
+### Recipe 3: Progressive Flow
+step 1: email input only + 'Continue' button. Step 2: slides to password input (or magic link option). Each step transitions with slide-left animation. Progress indicator at top. Reduces cognitive load. Back button to return to email.
+
+### Recipe 4: Modal Sign-In
+dialog/modal with dark overlay. Glass card centered. Compact form: email, password, submit. Close X and Escape to dismiss. Card scales in with spring. Tab-trap focus within modal. Auto-focus email input. Clean, non-intrusive.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

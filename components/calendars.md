@@ -247,3 +247,81 @@ When generating Calendars components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Calendars component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Month grid (7-column)
+2. Week strip horizontal scroll
+3. Year overview heatmap grid
+4. Agenda list view
+5. Dual month side-by-side
+
+### 🎨 Surface Axis
+1. Dark card with cell hover highlights
+2. Glass container with frosted day cells
+3. Minimal outlined grid, no fills
+4. Gradient accent on selected range
+5. Color-coded event dot indicators
+
+### ⚡ Motion Axis
+1. Month slide-transition left/right with AnimatePresence
+2. Day cell pop-scale on select
+3. Range selection gradient sweep
+4. Today indicator pulse glow
+5. Hover cell lift with shadow
+
+### 🎭 Mood Axis
+1. Dashboard — compact, data-dense, monospace dates
+2. Elegant planner — serif month name, gold today ring
+3. Minimal — thin lines, lots of space, subtle
+4. Colorful — each month a different hue, playful
+5. Corporate — strict grid, brand-color accent only
+
+### 🧩 Composition Axis
+1. Date picker dropdown content
+2. Dashboard widget panel
+3. Full-page schedule view
+4. Inline form field calendar
+5. Sidebar mini-calendar
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Planner
+frosted-glass card container. Day cells have border-white/5. Hover cell fills with white/10 and lifts slightly. Selected day has brand-color ring + glow. Month transitions slide left/right with crossfade. Today cell has pulsing dot.
+
+### Recipe 2: Heatmap Year
+GitHub-style contribution grid. 52 columns × 7 rows of small colored squares. Color intensity maps to event density. Hover shows tooltip with count. Scroll-triggered stagger-in animation for squares.
+
+### Recipe 3: Agenda Stream
+vertical list of dated cards. Each card shows day name, date, and event list. Cards stagger-in on mount. Active day card is elevated with brand border. Clean, readable, lots of whitespace.
+
+### Recipe 4: Dual Panel
+two months side-by-side for range selection. Navigating months slides both panels together. Range fill uses gradient between start and end. Day cells scale on hover. Clean dark theme.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

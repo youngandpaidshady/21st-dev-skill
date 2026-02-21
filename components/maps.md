@@ -53,3 +53,81 @@ When generating Maps components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Maps component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Full-width interactive map
+2. Map card with location info sidebar
+3. Mini-map with address overlay
+4. Globe/3D map visualization
+5. Static map image with pin markers
+
+### 🎨 Surface Axis
+1. Dark-themed map tiles with brand-color pins
+2. Glass overlay panel with location details
+3. Satellite imagery with UI overlay
+4. Stylized illustration-style map
+5. Minimal outlined map with dots for cities
+
+### ⚡ Motion Axis
+1. Smooth pan and zoom on interaction
+2. Pins bounce in staggered on load
+3. Info card slides in on pin click
+4. Globe rotates slowly, arc lines animate
+5. Zoom-to-location with spring easing
+
+### 🎭 Mood Axis
+1. Corporate — clean pins, address cards, professional
+2. Travel — colorful, photo thumbnails, exploratory
+3. Data — heatmap overlay, density visualization
+4. Futuristic — globe, arc connections, dark theme
+5. Minimal — outline-only, single brand-color accent
+
+### 🧩 Composition Axis
+1. Contact page location map
+2. Store locator
+3. Coverage area visualization
+4. Event location details
+5. Global presence showcase
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Globe Network
+3D rotating globe (cobe library or Three.js). Arc lines animate between locations showing connections. Dots pulse at city locations. Dark background. Globe rotates slowly, can be dragged. Location labels float near dots. Premium SaaS globe visualization.
+
+### Recipe 2: Dark Tile Map
+interactive map with dark-themed tiles. Custom brand-color markers pulse on hover. Click marker: glass info card slides in from side with location details, image, and CTA. Smooth zoom and pan. Cluster markers for density.
+
+### Recipe 3: Dotted World
+SVG world map made of dots (dotted-map library). Highlighted regions in brand color. Hover region: tooltip with country name and stat. Dots pulse staggered by region on mount. Clean, abstract, data-focused.
+
+### Recipe 4: Static Pin Card
+rounded card containing a static map image with a single centered pin. Address text below. Directions link. Glass card surface. Pin has brand-color fill with pulse animation. Clean, functional, compact.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

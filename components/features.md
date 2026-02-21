@@ -277,3 +277,81 @@ When generating Features components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Features component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Bento grid (mixed card sizes)
+2. Icon + text card grid (3 columns)
+3. Alternating left-right sections
+4. Feature carousel horizontal scroll
+5. List with large icon markers left
+
+### 🎨 Surface Axis
+1. Glass cards on gradient mesh
+2. Outlined cards with icon glow
+3. Solid cards with gradient hover fill
+4. Full-bleed image sections alternating
+5. Card with pattern backgrounds (dots, lines)
+
+### ⚡ Motion Axis
+1. Scroll-triggered stagger entrance by card
+2. Icon animates/pulses on card hover
+3. Card tilts 3D on hover
+4. Feature number counts up on scroll enter
+5. Background pattern shifts on hover
+
+### 🎭 Mood Axis
+1. SaaS product — clean, icon-forward, benefit text
+2. Technical — code snippets, API references, precise
+3. Creative — illustrations, playful language, color
+4. Enterprise — conservative, data-backed, professional
+5. Startup — bold, minimal, high contrast
+
+### 🧩 Composition Axis
+1. Homepage features section
+2. Product page capabilities grid
+3. Landing page benefit blocks
+4. Documentation feature overview
+5. Pricing page feature comparison
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Bento
+mixed-size grid (CSS grid with span-2 hero card). Each card is frosted glass with unique icon. Hero card has gradient background + larger content. Cards stagger-in on scroll. Hover lifts card + adds brand-color glow. Each card has a subtle pattern background (dots/lines/noise) unique from siblings.
+
+### Recipe 2: Alternating Showcase
+full-width sections alternating image-left/text-right, then image-right/text-left. Each section scroll-triggers: image slides in from side, text fades up staggered (badge → headline → description → CTA). Sections separated by subtle gradient dividers.
+
+### Recipe 3: Icon Grid
+3-column grid of feature cards. Each card: large icon (48px) with brand-color background circle, bold title, description text. Icons animate (spin, bounce, or pulse) on card hover. Cards have subtle border that turns brand-color on hover. Stagger-in on scroll.
+
+### Recipe 4: Metric Features
+feature cards each containing a large animated counter number (e.g., '99.9%', '10M+', '<50ms'). Numbers count-up or type-in on scroll visibility. Below number: feature title and description. Cards separated by thin vertical dividers.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+

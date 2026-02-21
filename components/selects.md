@@ -258,3 +258,81 @@ When generating Selects components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Selects component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Standard dropdown select
+2. Searchable/filterable select
+3. Multi-select with tag chips
+4. Grouped options with headers
+5. Combobox (type + select)
+
+### 🎨 Surface Axis
+1. Glass trigger + glass dropdown
+2. Outlined trigger with solid dropdown
+3. Dark trigger with brand-color active option
+4. Pill-shaped trigger with popover dropdown
+5. Minimal underline trigger with fly-out
+
+### ⚡ Motion Axis
+1. Dropdown scales in from trigger with spring
+2. Options stagger fade-in
+3. Selected option check icon pops in
+4. Multi-select: tags spring-scale in on add
+5. Clear all: tags collapse out in sequence
+
+### 🎭 Mood Axis
+1. Form standard — clean, label above, validation
+2. Filter — pill-shaped, count badge, compact
+3. Settings — full-width, detailed option descriptions
+4. Creative — color swatches or rich option previews
+5. Command — search-first, keyboard-driven
+
+### 🧩 Composition Axis
+1. Form field select input
+2. Table column filter
+3. Navigation locale/region selector
+4. Settings preference dropdown
+5. Search filter refinement
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Combobox
+glass trigger button shows selected value. Click: glass dropdown with search input at top. Options filter live. Active option has brand-color left bar indicator. Selected has checkmark. Keyboard navigable. Dropdown springs in from trigger anchor.
+
+### Recipe 2: Tag Multi-Select
+trigger shows selected items as pill tags. Tags have X remove button. Click: dropdown with checkboxes per option. Selecting adds tag with spring-scale animation. Removing: tag collapses out. 'Clear All' link. Overflow: '+N more' counter tag.
+
+### Recipe 3: Rich Option Select
+each option shows icon + title + description (2-line). Hover: option row highlights. Selected: checkmark right-aligned. Options grouped by category with bold section headers. Dropdown has max-height with internal scroll. Premium, informative.
+
+### Recipe 4: Inline Search Select
+input field that doubles as search. Type to filter options in dropdown below. Options highlighted matching characters in bold. Arrow key navigation. Enter selects. Tab autocompletes. Used for city/country/user search selection.
+
+## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+
+> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+
+1. **Particle trail on hover** — tiny dots follow cursor across the surface
+2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
+3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
+4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
+5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
+6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
+7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
+8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
+9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
+10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
+11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
+12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
+13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
+14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
+15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+
