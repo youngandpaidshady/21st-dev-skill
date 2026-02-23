@@ -8,17 +8,38 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
-- Standard React component patterns
-- Tailwind CSS styling
-- TypeScript interfaces
+The following techniques are essential for premium Sign Ups implementations:
+
+- **Framer Motion animations**
+- **React Hook Form**
+- **Zod schema validation**
+- **cn() utility (clsx + tailwind-merge)**
+- **Radix UI primitives**
+- **Lucide React icons**
+- **React state management**
+- **CSS gradients**
+- **Next.js Link routing**
+- **ARIA accessibility attributes**
 
 ## 2. Dependencies & Libraries
 
-- `class-variance-authority` — Variant management
-- `clsx` + `tailwind-merge` — via `cn()` utility
-- `@radix-ui/*` — Accessible primitives
+Install commonly needed packages:
+```bash
+npm install framer-motion react-hook-form @hookform/resolvers zod clsx tailwind-merge lucide-react @radix-ui/react-label
+```
+
+| Dependency | Purpose |
+|---|---|
+| `framer-motion` | Physics-based animations |
+| `react-hook-form` | Form state management |
+| `@hookform/resolvers` | Form state management |
+| `zod` | Schema validation |
+| `clsx` | Class composition |
+| `tailwind-merge` | Class composition |
+| `lucide-react` | SVG icon library |
+| `@radix-ui/react-label` | Headless accessible primitives |
 
 ## 3. Real Component Archetypes
 
@@ -28,7 +49,7 @@ These are actual component implementations found in the 21st.dev registry:
 ## 6. Integration Workflow
 
 1. Create the component file in `/components/ui/sign-up.tsx`
-2. Install required dependencies: `class-variance-authority`
+2. Install required dependencies: `framer-motion, react-hook-form, @hookform/resolvers`
 3. Ensure `cn()` utility exists at `@/lib/utils`
 4. Use `cva()` for variant management when the component has multiple visual states
 5. Wrap with `React.forwardRef` for composability with form libraries
@@ -111,23 +132,27 @@ left side: sign-up form with glass card. Right side: animated value propositions
 ### Recipe 4: One-at-a-Time
 conversational flow: one field per screen. Large input, single question ('What's your email?'). Enter key or button advances. Progress dots. Backtrack possible. Reduces abandonment. Final screen: account created + welcome.
 
-## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+## 11. 🌀 Chaos Modifiers
 
-> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
 
-1. **Particle trail on hover** — tiny dots follow cursor across the surface
-2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
-3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
-4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
-5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
-6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
-7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
-8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
-9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
-10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
-11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
-12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
-13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
-14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
-15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Registration page**
+- **Onboarding first step**
+- **Auth modal**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Sign Ups:
+
+- `components/forms.md` — Forms
+- `components/inputs.md` — Inputs
+- `components/buttons.md` — Buttons
+- `components/checkboxes.md` — Checkboxes
+- `components/links.md` — Links
 

@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 60 analyzed Buttons implementations:
 
@@ -261,3 +261,84 @@ When generating Buttons components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Buttons component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Standard inline button
+2. Icon-only circular button
+3. Split button (action + dropdown)
+4. Button group bar
+5. FAB floating action button
+
+### 🎨 Surface Axis
+1. Gradient fill with inner shadow
+2. Glass with backdrop-blur + border-white/10
+3. Solid with brand-color + dark text
+4. Outlined with hover-fill transition
+5. Neon with outer glow ring
+
+### ⚡ Motion Axis
+1. Magnetic cursor attraction (pull toward click point)
+2. Ripple effect expanding from click position
+3. Scale spring (whileHover: 1.02, whileTap: 0.97)
+4. Shimmer sweep across surface on hover
+5. Particle explosion on click (radial burst)
+
+### 🎭 Mood Axis
+1. Premium dark — subtle gradient, gold accents
+2. Playful — rounded-full, bright color, bounce
+3. Brutal — sharp rect, 3px border, uppercase
+4. Ghost — transparent bg, text only, underline hover
+5. Cyberpunk — neon border, glitch hover, scan-lines
+
+### 🧩 Composition Axis
+1. Primary CTA in hero section
+2. Form submit button with loading state
+3. Navigation action button
+4. Card action footer
+5. Toolbar icon button row
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Magnetic Pull
+button magnetically tracks cursor within 150px radius. Lerps position toward cursor. Click triggers ripple circle expanding from click point. Surface has subtle gradient (brand-color to 10% darker). Scale-tap 0.97. Focus ring glows.
+
+### Recipe 2: Particle Burst
+solid dark button with brand-color text. On click, 12 small particles explode radially outward from center, fading and shrinking over 600ms. Button scales to 0.95 on tap. Hover adds a shimmer sweep across the surface.
+
+### Recipe 3: Glass CTA
+frosted glass button with backdrop-blur-xl, border-white/10, brand-color text. Hover lifts Y-2px with shadow increase. Active scale 0.97. Loading state shows animated gradient moving left-to-right behind glass.
+
+### Recipe 4: Neon Outline
+transparent background with 1px brand-color border that glows (box-shadow bloom). Hover fills background with brand-color at 10% opacity. Text color matches border. Double-click protection with cooldown.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Every page — forms, CTAs, navigation, toolbars, dialogs**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Buttons:
+
+- `components/forms.md` — Forms
+- `components/heroes.md` — Heroes
+- `components/cards.md` — Cards
+- `components/dialogs--modals.md` — Dialogs / Modals
+- `components/navigation-menus.md` — Navigation Menus
+- `components/tooltips.md` — Tooltips
+

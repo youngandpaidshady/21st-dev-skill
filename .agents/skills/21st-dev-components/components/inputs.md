@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 60 analyzed Inputs implementations:
 
@@ -263,3 +263,86 @@ When generating Inputs components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Inputs component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Standard labelled input
+2. Floating label input
+3. Input with icon prefix/suffix
+4. Search input with results dropdown
+5. Input group (multiple fields inline)
+
+### 🎨 Surface Axis
+1. Dark with glow border on focus
+2. Outlined with brand-color focus ring
+3. Underline-only (material style)
+4. Glass with backdrop-blur
+5. Solid fill with no border
+
+### ⚡ Motion Axis
+1. Label floats up on focus with spring
+2. Focus: border color transitions + glow
+3. Error: shake animation + red border
+4. Character count animates
+5. Clear button: X icon fades in when input has value
+
+### 🎭 Mood Axis
+1. Clean modern — floating label, validation inline
+2. Terminal — monospace, green caret, dark bg
+3. Material — underline, floating label, ripple
+4. Minimal — no border, underline only, spare
+5. Premium — glass, glow focus, brand accent
+
+### 🧩 Composition Axis
+1. Form text input
+2. Search bar
+3. Chat message input
+4. Login email/password
+5. Filter/tag input
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Float Glass
+frosted-glass input with backdrop-blur. Label starts as placeholder, floats above on focus with spring animation. Focus: brand-color border glow (0 0 0 2px). Unfocused with value: label stays floated in text-xs. Error: red border + shake + error message below.
+
+### Recipe 2: Neon Terminal
+dark background (#0a0a0a) input with monospace font. Green caret blinks. No border, just a subtle bottom glow line (green/brand). Focus: glow intensifies. Prefix '>' character. Autocomplete dropdown styled as terminal output.
+
+### Recipe 3: Search Command
+rounded-full input with search icon left and keyboard shortcut badge right (⌘K). Focus: expands width + shows results dropdown below. Results dropdown is glass with stagger-in items. Clear button (X) appears when input has value. Full command-palette upgrade path.
+
+### Recipe 4: Tagged Input
+input that converts typed text to tag chips on Enter/comma. Tags are rounded pills with remove X. Tags enter with spring-scale animation. Remove with collapse-out animation. Input auto-resizes. Tag overflow wraps to new line.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Forms**
+- **Search bars**
+- **Chat input**
+- **Settings**
+- **Auth pages**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Inputs:
+
+- `components/forms.md` — Forms
+- `components/buttons.md` — Buttons
+- `components/icons.md` — Icons
+- `components/popovers.md` — Popovers
+

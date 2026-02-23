@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 13 analyzed Empty States implementations:
 
@@ -229,3 +229,83 @@ When generating Empty States components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Empty States component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Centered icon + text stack
+2. Illustration + headline + CTA
+3. Full-page empty state
+4. Inline empty card
+5. Split (illustration left, text right)
+
+### 🎨 Surface Axis
+1. Subtle gradient background with centered content
+2. Dashed border container (drop zone feel)
+3. Glass card on dark background
+4. Outlined container with muted palette
+5. Full-bleed illustration background
+
+### ⚡ Motion Axis
+1. Illustration floats with gentle bob animation
+2. Text fades in staggered after illustration
+3. CTA button springs in last
+4. Dashed border animates marching-ants style
+5. Parallax layers in illustration on mouse move
+
+### 🎭 Mood Axis
+1. Friendly — cute illustration, warm text, helpful CTA
+2. Minimal — icon, one line, subtle
+3. Onboarding — instructional, numbered steps
+4. Error state — muted, recovery action offered
+5. Creative — animated character, playful message
+
+### 🧩 Composition Axis
+1. Table/list with no data yet
+2. Search with zero results
+3. Inbox with no messages
+4. Dashboard new user first visit
+5. File browser empty folder
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Floating Ghost
+centered stack with a large (120px) semi-transparent icon that bobs gently (translateY ±8px, 3s loop). Below: headline in muted text, helpful description, and primary CTA button. Button springs in 200ms after text. Clean, calming.
+
+### Recipe 2: Dashed Drop Zone
+dashed border rounded-xl container with marching-ants animation. Centered upload icon + 'Drop files here or click to browse' text. Hover: border turns brand-color solid, background tints. Drag-over: scale 1.02 + glow. Looks interactive.
+
+### Recipe 3: Onboard Steps
+empty state as an onboarding card. 3 numbered steps with icon + instruction. Steps stagger-in on mount. First incomplete step is highlighted. Completion progress indicator at top. CTA: 'Get Started' at bottom.
+
+### Recipe 4: Illustrated Story
+custom SVG illustration (abstract shapes forming a scene). Illustration layers parallax on mouse move. Headline below animation. Brand-color CTA button. Everything fades in with stagger. Premium, not generic.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Dashboard with no data**
+- **Search with no results**
+- **First-time user views**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Empty States:
+
+- `components/buttons.md` — Buttons
+- `components/images.md` — Images
+- `components/icons.md` — Icons
+

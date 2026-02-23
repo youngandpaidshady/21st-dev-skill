@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 45 analyzed Badges implementations:
 
@@ -256,3 +256,85 @@ When generating Badges components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Badges component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Inline pill next to text
+2. Floating indicator on parent corner
+3. Stacked badge group
+4. Badge with icon prefix
+5. Badge with count number
+
+### 🎨 Surface Axis
+1. Solid fill with high contrast text
+2. Outlined with colored border only
+3. Gradient fill (brand spectrum)
+4. Frosted glass with blur
+5. Glow-ring around solid badge
+
+### ⚡ Motion Axis
+1. Pop-in scale on mount
+2. Bounce on count change
+3. Pulse for notifications
+4. Shimmer sweep on hover
+5. Shake for attention
+
+### 🎭 Mood Axis
+1. Status indicator — green/yellow/red minimal
+2. Product tag — rounded-full, brand gradient
+3. Notification count — circular, red, bold number
+4. Achievement — gold/bronze, icon+text, premium
+5. Technical label — monospace, outlined, code-like
+
+### 🧩 Composition Axis
+1. On avatar corner (notification count)
+2. Next to navigation item label
+3. Inside table cell for status
+4. On card header for category
+5. Inline with heading for 'NEW' marker
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glow Status
+small rounded-full pill (6px height) with solid fill. Active badges emit a box-shadow glow matching their color. Status dot variant is just 8px circle. Hover amplifies glow. 'New' variant has shimmer sweep animation.
+
+### Recipe 2: Glass Tag
+frosted backdrop-blur-sm badge with border-white/10. Text in brand color. Slightly larger (28px height). Icon prefix option. Hover lifts with subtle shadow. Used for category labels.
+
+### Recipe 3: Pulse Counter
+circular notification badge (20px) with bold count number. Solid red fill. Pulses scale between 1.0 and 1.1 on 2s loop. Bounces (spring) when count value changes. Positioned absolute at -4px top-right of parent.
+
+### Recipe 4: Achievement Medal
+rounded-lg badge with gradient fill (gold-to-amber). Small icon left of text. Subtle inner shadow for depth. Sparkle particle occasionally floats up from surface. Premium feel.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Navigation items**
+- **Table cells**
+- **Card headers**
+- **Avatar overlays**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Badges:
+
+- `components/avatars.md` — Avatars
+- `components/buttons.md` — Buttons
+- `components/cards.md` — Cards
+- `components/navigation-menus.md` — Navigation Menus
+

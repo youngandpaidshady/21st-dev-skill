@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 20 analyzed AI Chats implementations:
 
@@ -303,23 +303,27 @@ messages stack in a single column with a glowing vertical line connecting them. 
 ### Recipe 4: Paper Chat
 warm cream background (#faf8f5), messages in handwriting-style font on card-stock textured bubbles. Subtle paper fold shadow on each message. Messages fade-drift in from below. Input area styled as a torn-paper edge.
 
-## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+## 11. 🌀 Chaos Modifiers
 
-> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
 
-1. **Particle trail on hover** — tiny dots follow cursor across the surface
-2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
-3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
-4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
-5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
-6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
-7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
-8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
-9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
-10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
-11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
-12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
-13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
-14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
-15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Chat application**
+- **Support widget**
+- **Dashboard assistant**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with AI Chats:
+
+- `components/inputs.md` — Inputs
+- `components/buttons.md` — Buttons
+- `components/avatars.md` — Avatars
+- `components/scroll-areas.md` — Scroll Areas
+- `components/spinner-loaders.md` — Spinner Loaders
 

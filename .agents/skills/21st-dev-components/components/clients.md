@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 30 analyzed Clients implementations:
 
@@ -260,3 +260,82 @@ When generating Clients components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Clients component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Logo strip horizontal row
+2. Logo grid (4-6 columns)
+3. Scrolling ticker tape (infinite)
+4. Logo cloud random placement
+5. Carousel with client details
+
+### 🎨 Surface Axis
+1. Grayscale logos with color on hover
+2. White logos on dark background
+3. Glass cards containing logos
+4. Outlined containers per logo
+5. Gradient overlay that reveals on hover
+
+### ⚡ Motion Axis
+1. Infinite scroll ticker (CSS translateX loop)
+2. Logo fade-in stagger on scroll
+3. Hover: grayscale to color transition
+4. Logo scale-up on hover with shadow
+5. Parallax logos at different scroll speeds
+
+### 🎭 Mood Axis
+1. Enterprise — clean, minimal, uniformly sized
+2. Startup — varied sizes, playful arrangement
+3. Tech — dark mode, monochrome, dense
+4. Creative agency — colorful, dynamic, animated
+5. Trust builder — large logos, quotes alongside
+
+### 🧩 Composition Axis
+1. Below hero section trust strip
+2. Dedicated partners page grid
+3. Footer pre-section strip
+4. Inside 'Trusted by' card block
+5. Sidebar scrolling logo rail
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Infinite Ticker
+seamless horizontal scroll of client logos. Duplicated set for infinite loop. CSS animation translateX. Grayscale by default, color on hover. Pause on hover. Dark background, logos at 60% opacity until hovered.
+
+### Recipe 2: Glass Grid
+4-column grid of frosted-glass cards, each containing a centered logo. Cards have border-white/10. Hover lifts card + reveals brand color background tint. Stagger-in on scroll viewport enter. 'Trusted by 500+ companies' heading above.
+
+### Recipe 3: Cloud Float
+logos positioned in a randomized cloud layout with slight overlaps. Different sizes suggesting importance. Logos slowly drift on random paths (CSS keyframes, different durations). Hover pins a logo and enlarges it.
+
+### Recipe 4: Logo Marquee
+two rows scrolling in opposite directions. Top row left-to-right, bottom row right-to-left. Different speeds. Gradient mask fades edges to transparent. Clean dark background.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Landing page social proof**
+- **About page**
+- **Case studies header**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Clients:
+
+- `components/heroes.md` — Heroes
+- `components/testimonials.md` — Testimonials
+

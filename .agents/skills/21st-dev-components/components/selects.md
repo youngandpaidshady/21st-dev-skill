@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 60 analyzed Selects implementations:
 
@@ -48,7 +48,7 @@ npm install @base-ui-components/react @hookform/resolvers @number-flow/react @ph
 | Dependency | Purpose |
 |---|---|
 | `@base-ui-components/react` | Utility |
-| `@hookform/resolvers` | Utility |
+| `@hookform/resolvers` | Form state management |
 | `@number-flow/react` | Utility |
 | `@phosphor-icons/react` | Utility |
 | `@radix-ui/react-avatar` | Headless accessible primitives |
@@ -258,3 +258,86 @@ When generating Selects components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Selects component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Standard dropdown select
+2. Searchable/filterable select
+3. Multi-select with tag chips
+4. Grouped options with headers
+5. Combobox (type + select)
+
+### 🎨 Surface Axis
+1. Glass trigger + glass dropdown
+2. Outlined trigger with solid dropdown
+3. Dark trigger with brand-color active option
+4. Pill-shaped trigger with popover dropdown
+5. Minimal underline trigger with fly-out
+
+### ⚡ Motion Axis
+1. Dropdown scales in from trigger with spring
+2. Options stagger fade-in
+3. Selected option check icon pops in
+4. Multi-select: tags spring-scale in on add
+5. Clear all: tags collapse out in sequence
+
+### 🎭 Mood Axis
+1. Form standard — clean, label above, validation
+2. Filter — pill-shaped, count badge, compact
+3. Settings — full-width, detailed option descriptions
+4. Creative — color swatches or rich option previews
+5. Command — search-first, keyboard-driven
+
+### 🧩 Composition Axis
+1. Form field select input
+2. Table column filter
+3. Navigation locale/region selector
+4. Settings preference dropdown
+5. Search filter refinement
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Combobox
+glass trigger button shows selected value. Click: glass dropdown with search input at top. Options filter live. Active option has brand-color left bar indicator. Selected has checkmark. Keyboard navigable. Dropdown springs in from trigger anchor.
+
+### Recipe 2: Tag Multi-Select
+trigger shows selected items as pill tags. Tags have X remove button. Click: dropdown with checkboxes per option. Selecting adds tag with spring-scale animation. Removing: tag collapses out. 'Clear All' link. Overflow: '+N more' counter tag.
+
+### Recipe 3: Rich Option Select
+each option shows icon + title + description (2-line). Hover: option row highlights. Selected: checkmark right-aligned. Options grouped by category with bold section headers. Dropdown has max-height with internal scroll. Premium, informative.
+
+### Recipe 4: Inline Search Select
+input field that doubles as search. Type to filter options in dropdown below. Options highlighted matching characters in bold. Arrow key navigation. Enter selects. Tab autocompletes. Used for city/country/user search selection.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Forms**
+- **Filters**
+- **Settings**
+- **Data tables**
+- **Navigation**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Selects:
+
+- `components/forms.md` — Forms
+- `components/inputs.md` — Inputs
+- `components/buttons.md` — Buttons
+- `components/popovers.md` — Popovers
+

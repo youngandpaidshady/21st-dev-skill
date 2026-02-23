@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 34 analyzed Links implementations:
 
@@ -264,3 +264,86 @@ When generating Links components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Links component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Inline text link
+2. Block link card
+3. Navigation link list
+4. Link with icon right (arrow)
+5. Breadcrumb link chain
+
+### 🎨 Surface Axis
+1. Underline with brand-color on hover
+2. Background highlight fill on hover
+3. Animated underline (slide from left)
+4. No underline, color-change only
+5. Badge/pill styled link
+
+### ⚡ Motion Axis
+1. Underline slides from left to right on hover
+2. Background fill transitions from bottom-up
+3. Arrow icon slides right on hover
+4. Link text color transitions
+5. Hover: subtle lift with shadow
+
+### 🎭 Mood Axis
+1. Editorial — elegant underline, serif option
+2. Navigation — bold, active state indicator
+3. Utility — small, muted, functional
+4. Creative — animated, colorful, playful
+5. Documentation — code-link, monospace, subtle
+
+### 🧩 Composition Axis
+1. Inline within paragraph text
+2. Navigation sidebar item
+3. Footer link column entry
+4. Breadcrumb chain element
+5. Card/article 'Read more' link
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Slide Underline
+inline link with no default underline. On hover: a 2px underline (brand-color) slides in from left to right via scaleX transform (origin left). Color transitions to brand-color. Smooth 200ms transition.
+
+### Recipe 2: Arrow Link
+text link with small arrow icon (→) to the right. On hover: arrow slides right 4px with spring transition. Text color shifts. Used for 'Learn more →' style navigation links.
+
+### Recipe 3: Glow Block
+block-level link (padding 8px 16px) with no background. On hover: subtle brand-color background at 5% opacity + text brightens. Active: scale 0.98. Used in navigation lists. Active state: brand-color left bar indicator.
+
+### Recipe 4: Breadcrumb Chain
+linked items separated by '/' or chevron separator. Each segment is clickable. Last segment is muted (current page). Segments have hover underline. Overflow: collapse middle segments into '...' dropdown. Clean, functional.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Navigation**
+- **Footer**
+- **Breadcrumbs**
+- **Inline text**
+- **Cards**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Links:
+
+- `components/navigation-menus.md` — Navigation Menus
+- `components/footers.md` — Footers
+- `components/cards.md` — Cards
+- `components/icons.md` — Icons
+

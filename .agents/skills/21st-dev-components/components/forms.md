@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 60 analyzed Forms implementations:
 
@@ -52,7 +52,7 @@ npm install @hookform/resolvers @mynaui/icons-react @radix-ui/react-accordion @r
 
 | Dependency | Purpose |
 |---|---|
-| `@hookform/resolvers` | Utility |
+| `@hookform/resolvers` | Form state management |
 | `@mynaui/icons-react` | Utility |
 | `@radix-ui/react-accordion` | Headless accessible primitives |
 | `@radix-ui/react-avatar` | Headless accessible primitives |
@@ -83,7 +83,7 @@ npm install @hookform/resolvers @mynaui/icons-react @radix-ui/react-accordion @r
 | `radix-ui` | Headless accessible primitives |
 | `react-aria-components` | Utility |
 | `react-day-picker` | Utility |
-| `react-dropzone` | Utility |
+| `react-dropzone` | Drag-and-drop file handling |
 | `react-hook-form` | Form state management |
 | `react-icons` | Utility |
 | `sonner` | Toast notifications |
@@ -291,3 +291,88 @@ When generating Forms components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Forms component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Single-column vertical stack
+2. Two-column side-by-side fields
+3. Multi-step wizard form
+4. Inline horizontal form (search bar)
+5. Card-based grouped sections
+
+### 🎨 Surface Axis
+1. Glass card containing all fields
+2. Outlined container with section headers
+3. Flat dark with input focus glow
+4. Floating labels above inputs
+5. Paper-style with underline-only inputs
+
+### ⚡ Motion Axis
+1. Input focus: border glow + label float-up
+2. Validation shake on error
+3. Step transition slide left-to-right
+4. Submit button loading spinner
+5. Success: form collapses + checkmark reveal
+
+### 🎭 Mood Axis
+1. Clean modern — floating labels, validation inline
+2. Conversational — one field at a time, chat-like
+3. Enterprise — labels, descriptions, grouped sections
+4. Minimal — underline inputs, lots of space
+5. Playful — rounded inputs, colorful validation, emoji
+
+### 🧩 Composition Axis
+1. Sign up / registration form
+2. Contact/inquiry form
+3. Settings/preferences form
+4. Checkout payment form
+5. Multi-step onboarding wizard
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Wizard
+multi-step form in a frosted-glass card. Progress bar at top showing step completion. Each step slides in from right (AnimatePresence). Inputs have floating labels that animate up on focus. Validation shows inline with red accent. Final step: submit with loading → success confetti.
+
+### Recipe 2: Conversational Flow
+one field at a time, centered. User types answer, presses Enter, field slides up and next field slides in. Progress dots at bottom. Chat-like feel with assistant text above each field. Keyboard-first. Completion shows summary card.
+
+### Recipe 3: Dark Dashboard Form
+two-column layout on dark background. Inputs have subtle border, brand-color glow on focus. Labels are uppercase text-xs above inputs. Sections grouped with heading + divider. Submit button is full-width at bottom with gradient + magnetic hover.
+
+### Recipe 4: Inline Validator
+single-column form with real-time validation. Valid fields show green checkmark icon. Invalid: red border + shake + error message fades in. Labels float above inputs on focus. Submit disabled until all fields valid. Password strength meter included.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Auth pages**
+- **Settings**
+- **Contact page**
+- **Checkout**
+- **Onboarding**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Forms:
+
+- `components/inputs.md` — Inputs
+- `components/buttons.md` — Buttons
+- `components/checkboxes.md` — Checkboxes
+- `components/selects.md` — Selects
+- `components/radio-groups.md` — Radio Groups
+- `components/text-areas.md` — Text Areas
+

@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 60 analyzed Menus implementations:
 
@@ -269,3 +269,85 @@ When generating Menus components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Menus component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Vertical sidebar navigation
+2. Horizontal top nav bar
+3. Hamburger → mobile slide-out
+4. Mega menu with panels
+5. Command palette style
+
+### 🎨 Surface Axis
+1. Glass sidebar with blur
+2. Solid dark with active item accent
+3. Outlined with hover fill
+4. Full-height dark panel overlay
+5. Floating glass pill bar
+
+### ⚡ Motion Axis
+1. Active item indicator slides between items
+2. Menu item hover: bg fill transitions
+3. Mobile menu slides in from left with spring
+4. Sub-menu items stagger fade-in
+5. Menu opens with staggered item entrance
+
+### 🎭 Mood Axis
+1. Dashboard — icons + labels, collapsible to icon-only
+2. Marketing — clean, minimal, brand-focused
+3. Documentation — tree structure, search, hierarchical
+4. App — bottom tab bar, icon-focused, mobile-first
+5. Enterprise — multi-level, breadcrumbs, complex nav
+
+### 🧩 Composition Axis
+1. App sidebar navigation
+2. Website header nav
+3. Mobile hamburger menu
+4. Settings page section nav
+5. Documentation sidebar
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Sidebar
+frosted-glass sidebar (240px wide) with border-right-white/10. Logo at top. Menu items with icon + label. Active item has brand-color left bar indicator that slides between items with spring animation. Hover: subtle bg fill. Collapsible to icon-only (56px) with smooth width transition.
+
+### Recipe 2: Mega Panel
+horizontal nav bar item triggers full-width mega dropdown. Panel has multiple columns with grouped links. Featured item large card on right. Panel enters with scaleY from top with spring. Grouped sections with bold headers.
+
+### Recipe 3: Mobile Drawer
+hamburger icon triggers full-screen overlay menu. Dark backdrop fades in. Menu panel slides from left with spring. Items stagger-fade-in (50ms delay each). Close X animates from hamburger morphing. Large touch targets.
+
+### Recipe 4: Command Nav
+search-activated navigation (⌘K). Modal with search input and categorized results. Type to filter. Keyboard navigation with active highlight. Recent items section. Shortcut badges next to items. Clean, fast, developer-friendly.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Context menus**
+- **Right-click menus**
+- **Action menus**
+- **Navigation**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Menus:
+
+- `components/buttons.md` — Buttons
+- `components/icons.md` — Icons
+- `components/dropdowns.md` — Dropdowns
+- `components/navigation-menus.md` — Navigation Menus
+

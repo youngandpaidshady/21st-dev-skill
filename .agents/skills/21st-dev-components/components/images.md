@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 97 analyzed Images implementations:
 
@@ -283,3 +283,86 @@ When generating Images components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Images component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Full-bleed hero image
+2. Grid gallery (masonry/uniform)
+3. Image with caption card
+4. Before/after comparison slider
+5. Lightbox modal on click
+
+### 🎨 Surface Axis
+1. Rounded with subtle shadow
+2. Glass frame with border-white/10
+3. No chrome (full bleed)
+4. Polaroid-style with white border + caption
+5. Gradient overlay on image content
+
+### ⚡ Motion Axis
+1. Lazy load: blur placeholder → sharp reveal
+2. Hover: subtle zoom (scale 1.05) with overflow hidden
+3. Scroll: parallax displacement
+4. Gallery: masonry stagger-in on load
+5. Lightbox: scale-from-thumbnail with spring
+
+### 🎭 Mood Axis
+1. Portfolio — gallery, minimal chrome, focus on content
+2. E-commerce — product images, zoom, multi-angle
+3. Editorial — large hero images, overlay text
+4. Social — grid, rounded, interactive
+5. Technical — screenshots, annotations, precise
+
+### 🧩 Composition Axis
+1. Hero section background
+2. Product detail gallery
+3. Blog post inline images
+4. Team member photos
+5. Portfolio project showcase
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Blur Reveal
+image loads with blur(20px) + scale(1.1) placeholder. On load complete, transition to blur(0) + scale(1.0) over 600ms. Smooth, premium loading experience. Wrapper maintains aspect ratio to prevent layout shift. next/image optimized.
+
+### Recipe 2: Parallax Hero
+full-width image with CSS transform: translateY on scroll creating parallax depth. Dark gradient overlay fading from bottom for text readability. Image pans slowly on mouse move for depth. Overflow hidden on container.
+
+### Recipe 3: Masonry Gallery
+responsive masonry grid using CSS columns. Images stagger-fade-in on scroll visibility. Hover: subtle scale(1.03) with overflow hidden on container. Click: opens lightbox modal with scale-from-thumbnail spring transition. Lightbox has arrow navigation.
+
+### Recipe 4: Polaroid Card
+image wrapped in white-bordered card (asymmetric padding: more at bottom for caption). Subtle rotation (random -2° to 2°). Shadow for depth. Caption in handwriting font below image. Hover straightens rotation. Stack multiple for scattered photo feel.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Portfolio**
+- **Product gallery**
+- **Blog post**
+- **About page**
+- **Hero section**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Images:
+
+- `components/cards.md` — Cards
+- `components/carousels.md` — Carousels
+- `components/heroes.md` — Heroes
+- `components/dialogs--modals.md` — Dialogs / Modals
+

@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 60 analyzed Tables implementations:
 
@@ -277,3 +277,87 @@ When generating Tables components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Tables component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Full data table with headers
+2. Striped row table
+3. Card-per-row (mobile-friendly)
+4. Virtual scrolling table (large data)
+5. Expandable row table
+
+### 🎨 Surface Axis
+1. Dark with border-white/5 row dividers
+2. Alternating row tones
+3. Glass header, solid body
+4. Outlined cells grid
+5. Minimal lines-only (no cell borders)
+
+### ⚡ Motion Axis
+1. Row hover highlight transition
+2. Sort: column header click → arrow rotate + data reorder
+3. Row expand/collapse with spring height
+4. New row slides in from bottom
+5. Skeleton rows during data fetch
+
+### 🎭 Mood Axis
+1. Dashboard — compact, sortable, filterable, action-dense
+2. Admin — selection checkboxes, bulk actions, editable cells
+3. Analytics — number-heavy, conditional coloring, sparklines
+4. Minimal — read-only display, clean lines, simple
+5. Financial — fixed columns, decimal alignment, alternating rows
+
+### 🧩 Composition Axis
+1. Data management dashboard
+2. Admin panel listings
+3. Analytics report table
+4. Settings configuration table
+5. Search results listing
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Dashboard Table
+dark table with frosted-glass sticky header. Cell borders in white/5. Row hover: row background highlights. Sortable columns: click header → sort indicator rotates, data animates reorder. Pagination below. Checkbox column for selection. Actions column with icon buttons.
+
+### Recipe 2: Expandable Rows
+each row can expand to show detail panel below. Expand trigger: chevron rotates with spring. Detail area springs open height + content fades up. Multiple rows can be expanded. Clean hierarchy. Used for order details, user profiles, etc.
+
+### Recipe 3: Card Table
+on mobile, each row transforms into a card with key-value pairs stacked vertically. Responsive breakpoint switches between table (desktop) and card (mobile) layouts. Cards stagger-in on mobile scroll. Clean responsive pattern.
+
+### Recipe 4: Virtual Scroll
+table handles 100K+ rows with row virtualization. Only visible rows rendered. Smooth 60fps scrolling at any speed. Skeleton rows at edges of viewport. Sticky header. Fixed first column. Resizable column widths. Real enterprise performance.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Dashboard data views**
+- **Admin panels**
+- **Pricing comparison**
+- **Reports**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Tables:
+
+- `components/paginations.md` — Paginations
+- `components/buttons.md` — Buttons
+- `components/badges.md` — Badges
+- `components/checkboxes.md` — Checkboxes
+- `components/dropdowns.md` — Dropdowns
+- `components/scroll-areas.md` — Scroll Areas
+

@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 36 analyzed Spinner Loaders implementations:
 
@@ -238,3 +238,85 @@ When generating Spinner Loaders components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Spinner Loaders component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Centered page loader
+2. Inline button spinner
+3. Skeleton screen placeholder
+4. Progress bar (determinate)
+5. Logo/brand animated loader
+
+### 🎨 Surface Axis
+1. Circular spinner with brand-color arc
+2. Dot sequence pulsing
+3. Skeleton shimmer cards
+4. Linear progress bar with gradient
+5. 3D rotating brand logo
+
+### ⚡ Motion Axis
+1. Circular spin with easing (ease-in-out)
+2. 3 dots bounce in sequence
+3. Skeleton shimmer sweeps left-to-right
+4. Progress bar fill with animated gradient
+5. Logo morphs/rotates with spring
+
+### 🎭 Mood Axis
+1. System — clean spinner, minimal
+2. Playful — bouncing dots, colorful
+3. Premium — brand logo animation, smooth
+4. Technical — progress percentage, ETA
+5. Immersive — full-page loading experience
+
+### 🧩 Composition Axis
+1. Page initial load
+2. Button loading state
+3. Data fetch placeholder
+4. Form submission processing
+5. Content lazy-load skeleton
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Arc Spinner
+circular ring (32px) with brand-color arc segment. Rotates with spin animation (1s, ease-in-out). Arc length is 75% of circle. Ring has subtle track in muted color. Available in 3 sizes (sm/md/lg). Used inline or centered.
+
+### Recipe 2: Dot Bounce
+3 circular dots in a row. Each bounces vertically in sequence (200ms stagger). Brand-color fill. Smooth translateY animation with spring. Available in different sizes. Used for 'typing' indicators or loading states.
+
+### Recipe 3: Shimmer Skeleton
+placeholder cards/lines matching content layout shape. Light gray blocks with shimmer gradient sweeping left-to-right continuously. Blocks have rounded corners matching real content. Transitions to real content with crossfade on load.
+
+### Recipe 4: Brand Pulse
+brand logo (or letter mark) pulsing between 0.5 and 1.0 opacity with subtle scale shift (0.95-1.05). Centered on loading page. Below: loading text or progress percentage. Premium, branded loading experience. 2s ease loop.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Loading states everywhere**
+- **Button loading**
+- **Page transitions**
+- **Data fetching**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Spinner Loaders:
+
+- `components/buttons.md` — Buttons
+- `components/cards.md` — Cards
+- `components/tables.md` — Tables
+- `components/forms.md` — Forms
+

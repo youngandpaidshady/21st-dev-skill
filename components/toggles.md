@@ -8,17 +8,32 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
-- Standard React component patterns
-- Tailwind CSS styling
-- TypeScript interfaces
+The following techniques are essential for premium Toggles implementations:
+
+- **Framer Motion animations**
+- **Framer Motion spring physics**
+- **Radix UI primitives**
+- **cn() utility (clsx + tailwind-merge)**
+- **React state management**
+- **CSS keyframe animations**
+- **ARIA accessibility attributes**
 
 ## 2. Dependencies & Libraries
 
-- `class-variance-authority` — Variant management
-- `clsx` + `tailwind-merge` — via `cn()` utility
-- `@radix-ui/*` — Accessible primitives
+Install commonly needed packages:
+```bash
+npm install @radix-ui/react-switch framer-motion clsx tailwind-merge class-variance-authority
+```
+
+| Dependency | Purpose |
+|---|---|
+| `@radix-ui/react-switch` | Headless accessible primitives |
+| `framer-motion` | Physics-based animations |
+| `clsx` | Class composition |
+| `tailwind-merge` | Class composition |
+| `class-variance-authority` | Variant management |
 
 ## 3. Real Component Archetypes
 
@@ -28,7 +43,7 @@ These are actual component implementations found in the 21st.dev registry:
 ## 6. Integration Workflow
 
 1. Create the component file in `/components/ui/toggle.tsx`
-2. Install required dependencies: `class-variance-authority`
+2. Install required dependencies: `@radix-ui/react-switch, framer-motion, clsx`
 3. Ensure `cn()` utility exists at `@/lib/utils`
 4. Use `cva()` for variant management when the component has multiple visual states
 5. Wrap with `React.forwardRef` for composability with form libraries
@@ -111,23 +126,25 @@ dark track with lit thumb. On state: thumb glows brand-color with box-shadow blo
 ### Recipe 4: Feature Card Toggle
 full-width card with feature icon, title, description on left. Toggle switch on right. Card has subtle border. Toggle on: card gets faint brand-color background tint. Used in settings pages for feature flags. Clean, scannable layout.
 
-## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+## 11. 🌀 Chaos Modifiers
 
-> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
 
-1. **Particle trail on hover** — tiny dots follow cursor across the surface
-2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
-3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
-4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
-5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
-6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
-7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
-8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
-9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
-10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
-11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
-12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
-13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
-14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
-15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Settings**
+- **Dark mode switch**
+- **Feature flags**
+- **Notification preferences**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Toggles:
+
+- `components/forms.md` — Forms
+- `components/cards.md` — Cards
 

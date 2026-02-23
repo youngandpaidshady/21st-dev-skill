@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 29 analyzed Numbers implementations:
 
@@ -241,3 +241,84 @@ When generating Numbers components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Numbers component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Large stat number with label
+2. Counter grid (multiple stats)
+3. Number input stepper
+4. Animated counter inline
+5. Metric card with sparkline
+
+### 🎨 Surface Axis
+1. Dark card with large mono number
+2. Glass panel with counter
+3. Gradient text on dark background
+4. Outlined metric card
+5. Number with colored background
+
+### ⚡ Motion Axis
+1. Count-up animation on scroll visibility
+2. Number flip/roll animation on change
+3. Sparkline draws on mount
+4. Stepper value bounces on change
+5. Odometer-style digit roll
+
+### 🎭 Mood Axis
+1. Dashboard — compact, precise, data-dense
+2. Marketing — large, impressive, conversion-focused
+3. Financial — decimal precision, trend arrows, green/red
+4. Scientific — units, notation, monospace
+5. Playful — oversized, colorful, fun animations
+
+### 🧩 Composition Axis
+1. Dashboard KPI metric
+2. Homepage social proof stats
+3. Pricing plan number display
+4. Analytics counter widget
+5. Score/rating display
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Odometer Counter
+large display number where each digit rolls vertically (odometer-style) when value changes. Digits roll independently. Spring physics on the roll. Monospace font. Label below in text-xs muted. Scroll-triggered initial count-up from 0.
+
+### Recipe 2: Metric Card
+glass card containing: large number (text-5xl, mono), trend arrow (up green / down red), percentage change, sparkline chart, and label. Number counts up on scroll visibility. Sparkline draws with stroke animation. Card hovers with lift + shadow.
+
+### Recipe 3: Flip Counter
+event countdown style. Each digit is a flip card that animates top-half rotate down to reveal new digit. Used for countdown timers (DD:HH:MM:SS) or live counters. Dark background, light text. Digit separators with colons. Bold, physical feel.
+
+### Recipe 4: Gradient Stat
+large number (text-7xl) with gradient text (brand spectrum). Below: label in text-sm muted. Numbers count up from 0 on intersection observer trigger. Optional '+' suffix animated. Used for marketing stats like '10M+', '99.9%'.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Dashboard KPIs**
+- **Pricing display**
+- **Statistics section**
+- **Counters**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Numbers:
+
+- `components/cards.md` — Cards
+- `components/badges.md` — Badges
+- `components/icons.md` — Icons
+

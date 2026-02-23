@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 200 analyzed Heroes implementations:
 
@@ -304,3 +304,86 @@ When generating Heroes components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Heroes component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Full-viewport centered headline
+2. Split 50/50 (text left, visual right)
+3. Video/shader background with overlay text
+4. Stacked sections with scroll-triggered stages
+5. Asymmetric diagonal composition
+
+### 🎨 Surface Axis
+1. Animated GLSL shader background
+2. Video loop with dark overlay
+3. Gradient mesh with floating blobs
+4. Image hero with parallax layers
+5. Particle field (tsparticles/canvas)
+
+### ⚡ Motion Axis
+1. Headline typewriter or word-flip reveal
+2. Parallax layers on mouse move
+3. Scroll-triggered reveal stages
+4. CTA button magnetic + glow
+5. Background continuously animates (shader/particles)
+
+### 🎭 Mood Axis
+1. SaaS launch — bold headline, sub-text, dual CTAs
+2. Portfolio — name, title, scroll indicator, minimal
+3. Agency — dramatic, full-bleed video, overlay text
+4. Product — 3D mockup, feature badges, conversion
+5. Artistic — experimental layout, shader bg, abstract
+
+### 🧩 Composition Axis
+1. Landing page first fold
+2. Product homepage
+3. Portfolio entry point
+4. Documentation welcome
+5. App marketing page
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Shader Void
+full-viewport with custom GLSL shader background (dark flowing waves). Massive headline (text-7xl) fades up with stagger per word. Sub-text in muted color. Two CTA buttons: primary (gradient + glow) and secondary (outline). Scroll indicator chevron bounces at bottom.
+
+### Recipe 2: Split Product
+left 50%: headline, description, CTA buttons, trust badge row. Right 50%: 3D product mockup with subtle rotation on mouse move. Headline uses gradient text (brand spectrum). Trust badges stagger in. Right visual has glow shadow.
+
+### Recipe 3: Parallax Layers
+full-viewport with 3 parallax layers: background (gradient/image), midground (geometric shapes), foreground (text content). Mouse movement creates depth effect. Headline is text-7xl bold. Mouse-tracking glow spotlight effect on headline.
+
+### Recipe 4: Video Cinematic
+looping video background (muted, poster frame). Dark overlay (black/50). Centered content: announcement badge, headline, description, CTA button. Content reveals with stagger. Video has scanline overlay at 3%. Button has magnetic hover.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Landing page first fold**
+- **Product homepage**
+- **Portfolio entry**
+- **App marketing**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Heroes:
+
+- `components/buttons.md` — Buttons
+- `components/backgrounds.md` — Backgrounds
+- `components/badges.md` — Badges
+- `components/clients.md` — Clients
+- `components/images.md` — Images
+

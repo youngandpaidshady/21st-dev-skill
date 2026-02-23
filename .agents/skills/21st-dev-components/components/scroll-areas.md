@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 37 analyzed Scroll Areas implementations:
 
@@ -270,3 +270,85 @@ When generating Scroll Areas components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Scroll Areas component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Vertical scroll container with custom scrollbar
+2. Horizontal scroll strip
+3. Dual-axis scroll (2D pan)
+4. Virtual scroll for large lists
+5. Snap-scroll sections
+
+### 🎨 Surface Axis
+1. Custom thin scrollbar (brand-color thumb)
+2. Hidden scrollbar (thumb on hover only)
+3. Glass scrollbar on dark content
+4. Progress indicator bar instead of scrollbar
+5. No scrollbar (gesture/button scroll only)
+
+### ⚡ Motion Axis
+1. Smooth scroll with easing (lenis)
+2. Snap scroll (CSS scroll-snap)
+3. Parallax layers at different scroll speeds
+4. Scroll progress bar animates
+5. Fade edges: content fades at top/bottom edges
+
+### 🎭 Mood Axis
+1. System — native-feel but styled scrollbar
+2. Infinite feed — hidden scrollbar, endless content
+3. App — snap sections, full-viewport pages
+4. Dashboard — compact scroll areas, data tables
+5. Creative — horizontal scroll, parallax, immersive
+
+### 🧩 Composition Axis
+1. Long content area in sidebar
+2. Table body scroll
+3. Chat message history scroll
+4. Settings panel with overflow
+5. Gallery horizontal scroll strip
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Scrollbar
+Radix Scroll Area with custom 6px scrollbar thumb in brand-color. Track is transparent. Thumb has rounded-full corners. Thumb fades in on hover/scroll, fades out after 1.5s idle. Content area has gradient fade at top and bottom edges (transparent→background).
+
+### Recipe 2: Snap Carousel
+horizontal scroll area with CSS scroll-snap-type: x mandatory. Items snap to center. Active (snapped) item enlarges slightly. Navigation dots below reflect position. Touch-friendly. Gradient mask fades edges.
+
+### Recipe 3: Lenis Smooth
+Lenis smooth scroll wrapper for an entire page section. Provides buttery 60fps scrolling with easing. Scroll progress bar at right edge (thin line). Parallax layers within content move at different rates. Premium scroll feel.
+
+### Recipe 4: Virtual List
+virtualized scroll for 10,000+ items. Only visible items render. Scroll through at any speed without lag. Skeleton items flash briefly at edges. Custom scrollbar with position indicator. Overscan 5 items for smooth scrolling.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Sidebars**
+- **Chat panels**
+- **Code previews**
+- **Long content sections**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Scroll Areas:
+
+- `components/sidebars.md` — Sidebars
+- `components/ai-chats.md` — AI Chats
+- `components/tables.md` — Tables
+- `components/cards.md` — Cards
+

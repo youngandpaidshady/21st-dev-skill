@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 60 analyzed Radio Groups implementations:
 
@@ -241,3 +241,83 @@ When generating Radio Groups components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Radio Groups component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Vertical list of radio items
+2. Horizontal button group
+3. Card-select radio (entire card is option)
+4. Segmented control bar
+5. Visual option picker (image + label)
+
+### 🎨 Surface Axis
+1. Custom circle indicator with brand-color fill
+2. Button-style toggle group
+3. Glass card options
+4. Outlined cards with active brand border
+5. Minimal dot indicator only
+
+### ⚡ Motion Axis
+1. Indicator fill scales from center with spring
+2. Active card lifts + brand border transitions
+3. Segmented slider moves between options
+4. Check icon pops in with bounce
+5. Card options hover with subtle lift
+
+### 🎭 Mood Axis
+1. Form standard — clean circles, label right
+2. Pricing — card options, feature details each
+3. Settings — segmented control, compact, efficient
+4. Creative — image thumbnails as options
+5. Survey — large buttons, easy tap targets
+
+### 🧩 Composition Axis
+1. Form option selection
+2. Plan/tier selector
+3. Settings preference choice
+4. Filter mode switcher
+5. Survey/quiz answer picker
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Spring Dot
+custom radio with animated indicator dot. On select: dot scales from 0 to full size with spring overshoot. Outer ring in muted border, fills with brand-color on select. Label and optional description right. Clean, satisfying micro-interaction.
+
+### Recipe 2: Card Selector
+each option is a glass card with icon, title, description. Selected card gets brand-color border + subtle background tint + check badge corner. Unselected: muted border. Cards hover-lift. Used for plan or feature selection.
+
+### Recipe 3: Segmented Bar
+pill-shaped bar with options as segments. Active segment has brand-color background pill that slides between options (layoutId animation). Text contrast adjusts. Spring physics on slide. Compact, app-like control.
+
+### Recipe 4: Visual Picker
+grid of image-thumbnail options. Each: image, label below. Selected: brand-color ring glow + check overlay. Unselected: muted border. Hover: lift + enlarge preview. Used for theme/color/avatar selection.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Forms**
+- **Settings**
+- **Preference selection**
+- **Pricing toggle**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Radio Groups:
+
+- `components/forms.md` — Forms
+- `components/cards.md` — Cards
+

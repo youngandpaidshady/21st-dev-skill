@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 22 analyzed Avatars implementations:
 
@@ -203,3 +203,86 @@ When generating Avatars components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Avatars component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Circular avatar with status dot
+2. Rounded-square avatar (iOS style)
+3. Stacked avatar group with overlap
+4. Avatar with text label inline
+5. Large avatar card with bio snippet
+
+### 🎨 Surface Axis
+1. Gradient border ring around image
+2. Frosted glass container with glow
+3. Solid ring with brand-color accent
+4. Outlined with dashed animated border
+5. Neumorphic raised circle
+
+### ⚡ Motion Axis
+1. Pop-in scale spring on mount
+2. Ring pulse animation for online status
+3. Hover lift with shadow expansion
+4. Stagger-in for avatar groups
+5. Image crossfade on src change
+
+### 🎭 Mood Axis
+1. Professional — clean ring, initials fallback
+2. Gaming — hexagonal, neon border, rank badge
+3. Social — circular, story-ring gradient, online dot
+4. Corporate — square, subtle shadow, text label right
+5. Playful — irregular blob shape, bouncy hover
+
+### 🧩 Composition Axis
+1. Comment author indicator
+2. Navigation bar user menu trigger
+3. Team member grid card
+4. Chat message sender
+5. Profile header hero element
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Story Ring
+circular avatar with an animated conic-gradient border (Instagram-style). Ring rotates slowly. Online status dot (green) with pulse animation at bottom-right. Hover scales to 1.05 with shadow bloom. Fallback shows initials on gradient background.
+
+### Recipe 2: Hex Badge
+hexagonal clip-path avatar with neon border glow. Small rank badge overlay at bottom. Hover triggers a brief holographic sheen sweep across the image. Group variant overlaps with -8px margin and z-index stacking.
+
+### Recipe 3: Glass Profile Card
+large avatar (96px) centered in a frosted glass card. Name and role text below. Status dot on avatar. Card has subtle border-white/10. Avatar pops in with spring, text fades up staggered. Hover lifts entire card.
+
+### Recipe 4: Blob Avatar
+irregular organic blob shape using SVG clipPath. Blob shape morphs subtly on loop (4 control points shifting). Solid color background with initials. Hover pauses the morph and settles to circle.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Navigation bar**
+- **Chat messages**
+- **Team page**
+- **Comments**
+- **Profile**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Avatars:
+
+- `components/badges.md` — Badges
+- `components/tooltips.md` — Tooltips
+- `components/dropdowns.md` — Dropdowns
+- `components/cards.md` — Cards
+

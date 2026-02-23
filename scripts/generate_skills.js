@@ -12,6 +12,7 @@ const { DNA_4 } = require('./generative-dna-4.js');
 const { DNA_5 } = require('./generative-dna-5.js');
 const { DNA_6 } = require('./generative-dna-6.js');
 const { DNA_7 } = require('./generative-dna-7.js');
+const { PAGE_CONTEXT, FALLBACK_TECHNIQUES, FALLBACK_DEPS } = require('./component-context.js');
 
 // Merge all DNA batches into a single lookup
 const GENERATIVE_DNA = Object.assign({}, DNA_1, DNA_2, DNA_3, DNA_4, DNA_5, DNA_6, DNA_7);
@@ -342,53 +343,55 @@ function generateSkillFile(slug, componentInfo, prompts) {
     md += `> **Purpose:** Generate award-winning, production-ready ${name} components with unique designs every time.\n\n`;
     md += `---\n\n`;
 
-    // Section 1: Core Techniques
-    md += `## 1. Core Techniques (Observed in Real Components)\n\n`;
-    const techArray = [...allTechniques].sort();
-    if (techArray.length > 0) {
+    // Section 1: Core Techniques — use fallbacks for skeletal components
+    md += `## 1. Core Techniques\n\n`;
+    let techArray = [...allTechniques].sort();
+    if (techArray.length === 0 && FALLBACK_TECHNIQUES[slug]) {
+        techArray = FALLBACK_TECHNIQUES[slug];
+        md += `The following techniques are essential for premium ${name} implementations:\n\n`;
+    } else if (techArray.length > 0) {
         md += `The following techniques were found across the ${promptCount} analyzed ${name} implementations:\n\n`;
-        techArray.forEach(t => { md += `- **${t}**\n`; });
     } else {
-        md += `- Standard React component patterns\n`;
-        md += `- Tailwind CSS styling\n`;
-        md += `- TypeScript interfaces\n`;
+        techArray = ['Framer Motion animations', 'cn() utility (clsx + tailwind-merge)', 'CVA (class-variance-authority) variants', 'Tailwind CSS styling', 'TypeScript strict mode', 'React.forwardRef pattern', 'ARIA accessibility attributes'];
+        md += `Essential techniques for premium ${name} components:\n\n`;
     }
+    techArray.forEach(t => { md += `- **${t}**\n`; });
     md += `\n`;
 
-    // Section 2: Common Dependencies
+    // Section 2: Common Dependencies — use fallbacks for skeletal components
     md += `## 2. Dependencies & Libraries\n\n`;
-    const depArray = [...allDeps].filter(d => d && d.length > 1).sort();
-    if (depArray.length > 0) {
-        md += `Install commonly needed packages:\n`;
-        md += '```bash\n';
-        md += `npm install ${depArray.join(' ')}\n`;
-        md += '```\n\n';
-        md += `| Dependency | Purpose |\n|---|---|\n`;
-        depArray.forEach(d => {
-            let purpose = 'Utility';
-            if (d.includes('radix')) purpose = 'Headless accessible primitives';
-            else if (d.includes('framer-motion') || d === 'motion') purpose = 'Physics-based animations';
-            else if (d.includes('class-variance-authority') || d === 'cva') purpose = 'Variant management';
-            else if (d.includes('clsx') || d.includes('tailwind-merge')) purpose = 'Class composition';
-            else if (d.includes('lucide')) purpose = 'SVG icon library';
-            else if (d.includes('embla')) purpose = 'Carousel engine';
-            else if (d.includes('date-fns')) purpose = 'Date formatting';
-            else if (d.includes('react-hook-form')) purpose = 'Form state management';
-            else if (d.includes('zod')) purpose = 'Schema validation';
-            else if (d.includes('recharts')) purpose = 'Data visualization';
-            else if (d.includes('sonner')) purpose = 'Toast notifications';
-            else if (d.includes('vaul')) purpose = 'Drawer/sheet component';
-            else if (d.includes('cmdk')) purpose = 'Command palette';
-            else if (d.includes('three') || d.includes('@react-three')) purpose = '3D rendering';
-            else if (d.includes('gsap')) purpose = 'Professional animation';
-            else if (d.includes('next')) purpose = 'Next.js framework feature';
-            md += `| \`${d}\` | ${purpose} |\n`;
-        });
-    } else {
-        md += `- \`class-variance-authority\` — Variant management\n`;
-        md += `- \`clsx\` + \`tailwind-merge\` — via \`cn()\` utility\n`;
-        md += `- \`@radix-ui/*\` — Accessible primitives\n`;
+    let depArray = [...allDeps].filter(d => d && d.length > 1).sort();
+    if (depArray.length === 0 && FALLBACK_DEPS[slug]) {
+        depArray = FALLBACK_DEPS[slug];
+    } else if (depArray.length === 0) {
+        depArray = ['class-variance-authority', 'clsx', 'tailwind-merge', 'framer-motion', 'lucide-react'];
     }
+    md += `Install commonly needed packages:\n`;
+    md += '```bash\n';
+    md += `npm install ${depArray.join(' ')}\n`;
+    md += '```\n\n';
+    md += `| Dependency | Purpose |\n|---|---|\n`;
+    const depPurpose = (d) => {
+        if (d.includes('radix')) return 'Headless accessible primitives';
+        if (d.includes('framer-motion') || d === 'motion') return 'Physics-based animations';
+        if (d.includes('class-variance-authority') || d === 'cva') return 'Variant management';
+        if (d.includes('clsx') || d.includes('tailwind-merge')) return 'Class composition';
+        if (d.includes('lucide')) return 'SVG icon library';
+        if (d.includes('embla')) return 'Carousel engine';
+        if (d.includes('date-fns')) return 'Date formatting';
+        if (d.includes('react-hook-form') || d.includes('hookform')) return 'Form state management';
+        if (d.includes('zod')) return 'Schema validation';
+        if (d.includes('recharts')) return 'Data visualization';
+        if (d.includes('sonner')) return 'Toast notifications';
+        if (d.includes('vaul')) return 'Drawer/sheet component';
+        if (d.includes('cmdk')) return 'Command palette';
+        if (d.includes('three') || d.includes('@react-three')) return '3D rendering';
+        if (d.includes('gsap')) return 'Professional animation';
+        if (d.includes('next')) return 'Next.js framework feature';
+        if (d.includes('dropzone')) return 'Drag-and-drop file handling';
+        return 'Utility';
+    };
+    depArray.forEach(d => { md += `| \`${d}\` | ${depPurpose(d)} |\n`; });
     md += `\n`;
 
     // Section 3: Component Archetypes (from real file names)
@@ -501,11 +504,36 @@ function generateSkillFile(slug, componentInfo, prompts) {
             });
         }
 
-        // Section 11: Chaos Modifiers
-        md += `## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers\n\n`;
-        md += `> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.\n\n`;
-        CHAOS_MODIFIERS_GLOBAL.forEach((mod, i) => {
-            md += `${i + 1}. **${mod.split(' — ')[0]}** — ${mod.split(' — ')[1] || ''}\n`;
+        // Section 11: Reference to Chaos Modifiers (no longer duplicated)
+        md += `## 11. 🌀 Chaos Modifiers\n\n`;
+        md += `> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.\n\n`;
+    }
+
+    // NEW Section 12: When to Use (page context)
+    const ctx = PAGE_CONTEXT[slug];
+    if (ctx) {
+        md += `---\n\n`;
+        md += `## 12. 📍 When to Use — Page Context\n\n`;
+        md += `This component appears in these page types:\n\n`;
+        ctx.pages.forEach(p => { md += `- **${p}**\n`; });
+        md += `\n`;
+
+        // NEW Section 13: Composes With
+        md += `## 13. 🔗 Composes With\n\n`;
+        md += `Load these companion blueprints when building with ${name}:\n\n`;
+        ctx.composesWith.forEach(c => {
+            // Try both the raw slug and singularized version
+            let slug2 = c;
+            if (!FILENAME_MAP[slug2]) {
+                // Try removing trailing 's' or 'es'
+                if (slug2.endsWith('es') && FILENAME_MAP[slug2.slice(0, -2)]) slug2 = slug2.slice(0, -2);
+                else if (slug2.endsWith('s') && FILENAME_MAP[slug2.slice(0, -1)]) slug2 = slug2.slice(0, -1);
+            }
+            const compInfo = COMPONENT_MAP[slug2];
+            const filename = FILENAME_MAP[slug2];
+            if (filename) {
+                md += `- \`components/${filename}\` — ${compInfo ? compInfo.name : c}\n`;
+            }
         });
         md += `\n`;
     }

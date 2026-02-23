@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 29 analyzed Notifications implementations:
 
@@ -259,3 +259,85 @@ When generating Notifications components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Notifications component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Toast stack (top-right corner)
+2. Bell icon with dropdown panel
+3. Full-width banner notification
+4. Inline notification card
+5. Floating bubble notification
+
+### 🎨 Surface Axis
+1. Glass with colored left border accent
+2. Solid dark card with icon circle
+3. Outlined with status color border
+4. Gradient background matching severity
+5. Minimal text-only with dismiss
+
+### ⚡ Motion Axis
+1. Slide in from right with spring
+2. Stack reorder with layout animation
+3. Auto-dismiss with progress bar
+4. Bell icon shakes on new notification
+5. Dismiss: collapse height + fade
+
+### 🎭 Mood Axis
+1. System — clean, icons, timestamps, grouped
+2. Social — avatar, action text, interactive buttons
+3. Alert — urgent, prominent, action-required
+4. Subtle — toast, auto-dismiss, unobtrusive
+5. Rich — image preview, action buttons, expandable
+
+### 🧩 Composition Axis
+1. App-wide notification system
+2. Form validation feedback
+3. System status updates
+4. Social activity feed
+5. Chat message alerts
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Toast Stack
+notifications appear top-right as frosted-glass cards. Slide in from right with spring. Stack with 8px gaps, newest on top. Auto-dismiss with animated progress bar (brand-color). Dismiss X hover glow. Icons by type (info/success/warning/error). Sound-ready.
+
+### Recipe 2: Bell Dropdown
+bell icon in navbar. Red count badge (bounces on increment). Click: glass dropdown panel with notification list. Items: avatar + text + timestamp. Unread items have brand-color left bar. Mark all read button. Stagger-in animation.
+
+### Recipe 3: Inline Alert
+notification card embedded in content. Colored left border (4px) by severity. Icon + title + description. Action buttons (primary/secondary). Dismissible. Entrance: fade + slideY. Close: collapse height smoothly.
+
+### Recipe 4: Bubble Pop
+circular bubble notification that floats up from bottom-right. Pops in with spring scale. Shows avatar + count or icon. Click: expands to full notification card. Auto-shrinks back after 5s. Playful, attention-grabbing.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Dashboard real-time updates**
+- **Social feed**
+- **Messaging app**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Notifications:
+
+- `components/avatars.md` — Avatars
+- `components/badges.md` — Badges
+- `components/buttons.md` — Buttons
+- `components/toasts.md` — Toasts
+- `components/scroll-areas.md` — Scroll Areas
+

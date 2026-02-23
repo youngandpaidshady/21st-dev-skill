@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 49 analyzed Footers implementations:
 
@@ -255,3 +255,82 @@ When generating Footers components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Footers component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Multi-column links grid
+2. Single-row compact bar
+3. Mega footer with newsletter + columns
+4. Stacked centered columns
+5. Minimal dark bar with credits only
+
+### 🎨 Surface Axis
+1. Dark gradient from content to void black
+2. Glass panel separated from main content
+3. Solid dark with subtle top border
+4. Gradient mesh background behind columns
+5. Textured with noise grain overlay
+
+### ⚡ Motion Axis
+1. Scroll-triggered stagger entrance of columns
+2. Link hover: underline slides from left
+3. Newsletter input focus: border glow animation
+4. Social icons hover: color + lift
+5. Back-to-top button fade-in at scroll threshold
+
+### 🎭 Mood Axis
+1. Corporate — structured, legal links, logo heavy
+2. Startup — minimal, 3-4 links, casual tone
+3. Creative — animated, illustrated, unique layout
+4. SaaS — columns: Product, Resources, Company, Legal
+5. Portfolio — centered, name + social icons only
+
+### 🧩 Composition Axis
+1. Site-wide global footer
+2. Landing page bottom section
+3. Dashboard minimal footer
+4. Documentation site footer with sitemap
+5. Marketing page CTA + footer combined
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Void Fade
+dark gradient footer fading from content bg to #000000 over 200px. Four link columns stagger-in on scroll. Links hover with brand-color + underline slide. Newsletter form with glass input + CTA button. Social icons in a row with hover color + lift. Copyright bar at very bottom in text-xs muted.
+
+### Recipe 2: Glass Mega
+frosted-glass panel with border-top-white/10. Wide layout with 5 columns. Company logo + description in first column, link categories in rest. Bottom bar: copyright + locale selector + theme toggle. Everything staggers in on first scroll-into-view.
+
+### Recipe 3: Minimal Credits
+single dark bar, height 64px. Logo left, copyright text center, social icons right. Social icons hover: scale + brand-color. No link columns. Top border 1px white/5. Clean, minimal, functional.
+
+### Recipe 4: CTA-Footer Hybrid
+upper section: centered CTA block (headline + button + trust badges) on gradient background. Lower section: standard link columns + copyright on dark bg. CTA section animates in powerfully (scale + fade). Clear visual separation between CTA and footer.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Every page bottom — landing, dashboard, blog, docs**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Footers:
+
+- `components/links.md` — Links
+- `components/icons.md` — Icons
+- `components/inputs.md` — Inputs
+- `components/buttons.md` — Buttons
+

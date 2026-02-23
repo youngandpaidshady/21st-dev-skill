@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 46 analyzed Popovers implementations:
 
@@ -267,3 +267,85 @@ When generating Popovers components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Popovers component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Anchored tooltip-style panel
+2. Multi-section panel with header/body/footer
+3. Popover with form content
+4. Popover with list/menu content
+5. Nested popover chain
+
+### 🎨 Surface Axis
+1. Frosted glass with border-white/10
+2. Solid dark with subtle shadow
+3. Outlined card with arrow pointer
+4. Glass with gradient accent border
+5. Dark with brand-color header bar
+
+### ⚡ Motion Axis
+1. Scale-in from anchor point with spring
+2. Content stagger-fade on open
+3. Arrow points to trigger (positioned dynamically)
+4. Exit: scale-to-zero toward trigger
+5. Open/close with AnimatePresence
+
+### 🎭 Mood Axis
+1. Informational — text content, learn-more
+2. Interactive — form fields, action buttons
+3. Menu — list of options, clickable items
+4. Rich preview — image/meta preview card
+5. Minimal — small text tip, narrow width
+
+### 🧩 Composition Axis
+1. User profile preview on avatar hover
+2. Color picker or date selector
+3. Share/social options panel
+4. Filter options panel
+5. Help/context information tooltip
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Preview
+frosted-glass popover that appears on hover. Scale-in from trigger origin with spring. Contains: avatar, name, bio snippet, action button. Arrow pointer in matching glass style. Positioned dynamically to stay in viewport. Exit with scale-down.
+
+### Recipe 2: Action Panel
+popover with header (title + close X), body (action list items with icons), and footer (secondary action). Glass surface. Opens on click with spring scale. Items have hover highlight. Keyboard navigable (arrow keys, Escape close).
+
+### Recipe 3: Form Popover
+popover containing a compact form (2-3 fields). Appears on button click. Glass surface. Inputs have focus glow. Submit button at bottom. Success: popover closes + toast notification. Spring entrance from anchor.
+
+### Recipe 4: Nested Info
+informational popover with rich content: heading, paragraph, inline link that opens another popover. Chain of popovers. Each positioned to not overlap parent. Clean hierarchy. Used for progressive disclosure of complex info.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Hover previews**
+- **Quick actions**
+- **Rich tooltips**
+- **Settings**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Popovers:
+
+- `components/buttons.md` — Buttons
+- `components/avatars.md` — Avatars
+- `components/cards.md` — Cards
+- `components/forms.md` — Forms
+

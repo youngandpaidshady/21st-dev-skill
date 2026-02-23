@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 66 analyzed Calls to Action implementations:
 
@@ -51,7 +51,7 @@ npm install @hookform/resolvers @radix-ui/react-dialog @radix-ui/react-label @ra
 
 | Dependency | Purpose |
 |---|---|
-| `@hookform/resolvers` | Utility |
+| `@hookform/resolvers` | Form state management |
 | `@radix-ui/react-dialog` | Headless accessible primitives |
 | `@radix-ui/react-label` | Headless accessible primitives |
 | `@radix-ui/react-radio-group` | Headless accessible primitives |
@@ -269,3 +269,85 @@ When generating Calls to Action components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Calls to Action component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Centered headline + button stack
+2. Split 50/50 (text left, visual right)
+3. Full-bleed background with overlay text
+4. Floating card CTA on gradient bg
+5. Multi-column with icon features + CTA
+
+### 🎨 Surface Axis
+1. Gradient mesh background with glass card
+2. Dark solid with glowing CTA button
+3. Image/video background with text overlay
+4. Illustration backdrop with clean foreground
+5. Animated shader background
+
+### ⚡ Motion Axis
+1. Scroll-triggered entrance (fade up + scale)
+2. CTA button magnetic hover + glow pulse
+3. Background parallax on scroll
+4. Headline typewriter or word-flip animation
+5. Staggered reveal of features then button
+
+### 🎭 Mood Axis
+1. Urgent — countdown timer, red accents, bold
+2. Premium — dark bg, gold button, minimal text
+3. Friendly — warm colors, illustration, rounded
+4. Technical — code snippet CTA, terminal style
+5. Social proof — testimonial mini above CTA
+
+### 🧩 Composition Axis
+1. Page bottom final conversion block
+2. Mid-page section break CTA
+3. Sticky bottom bar CTA
+4. Exit-intent modal CTA
+5. Inline content CTA card
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Void Spotlight
+black background with a single radial-gradient spotlight on CTA button. Headline in 5xl bold, subtext in muted gray. Button glows with brand-color box-shadow, magnetic hover. Scroll-triggered fade-in-up.
+
+### Recipe 2: Gradient Wave
+full-bleed section with animated gradient mesh background. Glass card centered containing headline, sub-text, and primary CTA button. Card has border-white/10. Button has shimmer sweep on hover. Trust badges below.
+
+### Recipe 3: Countdown Urgency
+dark section with large countdown timer (DD:HH:MM:SS). Below timer: bold headline and CTA button. Timer numbers flip-animate on change. Button pulses glow when timer < 1 hour. Red accent color scheme.
+
+### Recipe 4: Terminal Prompt
+dark terminal-style card. Monospace text: '$ ready to start?' with blinking cursor. Below: action button styled as terminal command. Green-on-black color scheme. Card has scanline overlay.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Landing page final section**
+- **Blog post footer**
+- **Pricing page bottom**
+- **Email signup**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Calls to Action:
+
+- `components/buttons.md` — Buttons
+- `components/inputs.md` — Inputs
+- `components/backgrounds.md` — Backgrounds
+- `components/badges.md` — Badges
+

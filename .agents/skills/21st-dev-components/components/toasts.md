@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 27 analyzed Toasts implementations:
 
@@ -234,3 +234,83 @@ When generating Toasts components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Toasts component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Top-right stacked toasts
+2. Bottom-center single toast
+3. Full-width top banner toast
+4. Floating pill toast (centered)
+5. Bottom-right with undo action
+
+### 🎨 Surface Axis
+1. Glass with colored left accent bar
+2. Solid dark card with icon circle
+3. Gradient-accented by severity
+4. Minimal text-only toast
+5. Rich toast with image/avatar preview
+
+### ⚡ Motion Axis
+1. Slide in from right with spring
+2. Rise from bottom with fade
+3. Auto-dismiss: progress bar drains
+4. Dismiss: swipe gesture or collapse
+5. Stack reorders with layout animation
+
+### 🎭 Mood Axis
+1. System — clean, severity-colored, auto-dismiss
+2. Social — avatar, action description, interactive
+3. Undo — action confirmation with undo link/timer
+4. Minimal — text only, short, unobtrusive
+5. Rich — preview image, CTA button, persistent
+
+### 🧩 Composition Axis
+1. Form submission feedback
+2. Background action confirmation
+3. Error/warning notification
+4. Undo action prompt
+5. System status update
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Sonner Glass
+stacked glass toasts in bottom-right (or via Sonner library). Each: severity icon + title + description. Slide up from bottom with spring. Stack with 8px gaps. Auto-dismiss with progress bar (brand-color draining left-to-right). Swipe right to dismiss. Newest on bottom.
+
+### Recipe 2: Undo Bar
+centered bottom bar (pill-shaped) with action description + 'Undo' button + countdown timer. Appears with rise + fade. Auto-dismisses after countdown (5s). Undo click cancels action and collapses bar. Clean, non-blocking, useful.
+
+### Recipe 3: Rich Preview
+toast card with small image/avatar preview, text summary, and action button. Slides in from right. Persistent until dismissed. Used for notifications, messages, social actions. Glass surface. Close X in corner.
+
+### Recipe 4: Minimal Pill
+small rounded-full pill at top-center. Single line of text. Success: green accent. Error: red. Slides down from top. Auto-fades after 3s. No interaction needed. Smallest possible footprint. Unobtrusive status feedback.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Form submission feedback**
+- **Action confirmations**
+- **Error notifications**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Toasts:
+
+- `components/buttons.md` — Buttons
+- `components/icons.md` — Icons
+- `components/alerts.md` — Alerts
+

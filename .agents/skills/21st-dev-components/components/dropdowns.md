@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 24 analyzed Dropdowns implementations:
 
@@ -236,3 +236,85 @@ When generating Dropdowns components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Dropdowns component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Standard select dropdown
+2. Mega dropdown (multi-column)
+3. Command palette (search + results)
+4. Nested sub-menu cascade
+5. Action menu (right-click context)
+
+### 🎨 Surface Axis
+1. Frosted glass panel with border-white/10
+2. Solid dark with subtle shadow
+3. Outlined with selection highlight
+4. Glass with gradient active item
+5. Card-elevated with brand-color accent
+
+### ⚡ Motion Axis
+1. Scale-in from trigger with spring
+2. Items stagger-fade from top
+3. Hover item slides indicator bar
+4. Selection triggers subtle bounce
+5. Exit scale-to-zero toward trigger point
+
+### 🎭 Mood Axis
+1. System menu — compact, keyboard-navigable, clean
+2. Creative — icons, descriptions, colorful grouped
+3. Enterprise — categories, badges, breadcrumbs
+4. Minimal — text only, no icons, tight spacing
+5. Command — search input, shortcut keys, filtered
+
+### 🧩 Composition Axis
+1. Navigation sub-menu
+2. Form select input dropdown
+3. User menu (avatar trigger)
+4. Action/context menu (right-click)
+5. Filter selector dropdown
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Command
+frosted-glass dropdown with search input at top. Results filter in real-time. Items have icon + label + keyboard shortcut. Active item has brand-color left bar indicator. Scale-in spring from trigger. Keyboard navigable with live highlight.
+
+### Recipe 2: Cascade Menu
+primary menu triggers sub-menus on hover. Sub-menus appear to the right with slide-in animation. Each level has frosted glass. Active trail maintains highlight chain. Clean hierarchy with group labels.
+
+### Recipe 3: Context Ring
+right-click context menu appears with radial animation (items fan out from click point). Glass background. Items grouped with separators. Active item has brand-color fill. Typeahead search support.
+
+### Recipe 4: Mega Panel
+wide dropdown (600px+) with multiple columns. Sections grouped by category with bold headers. Icon + title + description per item. Featured item highlighted with gradient card. Enters via scale-Y from top.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Navigation**
+- **Settings**
+- **Context menus**
+- **Filters**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Dropdowns:
+
+- `components/buttons.md` — Buttons
+- `components/navigation-menus.md` — Navigation Menus
+- `components/icons.md` — Icons
+- `components/badges.md` — Badges
+

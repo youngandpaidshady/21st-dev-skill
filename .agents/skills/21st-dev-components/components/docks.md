@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 23 analyzed Docks implementations:
 
@@ -241,3 +241,83 @@ When generating Docks components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Docks component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Bottom-center horizontal dock
+2. Side rail vertical dock
+3. Floating pill dock
+4. Auto-hide dock (slide-out on hover edge)
+5. Corner cluster dock
+
+### 🎨 Surface Axis
+1. Frosted glass bar with border-white/10
+2. Solid dark panel with inner glow
+3. Individual glass icon containers
+4. Outlined capsule shape
+5. Gradient mesh background dock
+
+### ⚡ Motion Axis
+1. macOS-style magnification on hover proximity
+2. Icon pop-up spring on hover
+3. Dock auto-shows on mouse near edge
+4. Active icon bounce animation
+5. Tooltip floats above on hover delay
+
+### 🎭 Mood Axis
+1. macOS — magnification, reflections, glass
+2. Minimal — thin bar, no magnification, clean
+3. Gaming — neon icons, pulse on notification
+4. Productivity — grouped sections with dividers
+5. Creative — irregular spacing, playful bounce
+
+### 🧩 Composition Axis
+1. Application launcher bar
+2. Quick action toolbar
+3. Navigation primary rail
+4. Media player controls bar
+5. Chat app quick-switch panel
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: macOS Magnify
+horizontal glass bar bottom-center. Icons magnify on cursor proximity (scale increases closer to cursor). Spring physics on scale changes. Active icon has indicator dot below. Frosted background with border-white/10. Tooltip above on hover.
+
+### Recipe 2: Floating Pill
+pill-shaped glass dock floating bottom-center with margin. 6-8 icon buttons. Hover: icon lifts Y -4px with spring. Active: brand-color dot underneath. Dock itself has subtle shadow-bloom. Icons are Lucide or custom SVG.
+
+### Recipe 3: Auto-Rail
+vertical dock on left edge, hidden off-screen. Mouse approaching left edge triggers slide-in with spring. Icons stacked vertically. Active icon has brand-color background fill. Hover: tooltip pops right. Auto-hides after 2s no hover.
+
+### Recipe 4: Gaming Bar
+horizontal dock with neon border glow (brand color). Icons have individual glow on hover. Notification icons pulse with count badge. Transparent dark background. Icons are slightly larger than typical. Scanline overlay at 3%.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Desktop-style apps**
+- **Creative tools**
+- **Media players**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Docks:
+
+- `components/tooltips.md` — Tooltips
+- `components/icons.md` — Icons
+- `components/buttons.md` — Buttons
+

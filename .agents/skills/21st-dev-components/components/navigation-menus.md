@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 17 analyzed Navigation Menus implementations:
 
@@ -240,3 +240,86 @@ When generating Navigation Menus components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Navigation Menus component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Horizontal top bar with dropdowns
+2. Vertical sidebar with sections
+3. Tabbed navigation bar
+4. Breadcrumb + section nav combined
+5. Floating bottom navigation bar
+
+### 🎨 Surface Axis
+1. Glass bar with blur backdrop
+2. Solid dark with bottom border accent
+3. Outlined items with active fill
+4. Transparent overlay on hero
+5. Card-contained navigation block
+
+### ⚡ Motion Axis
+1. Active tab indicator slides with spring (layout animation)
+2. Dropdown enters with scale from top
+3. Mobile toggle with hamburger morph to X
+4. Hover: underline slides from left
+5. Scroll: nav collapses to compact mode
+
+### 🎭 Mood Axis
+1. SaaS — clean, logo left, links center, CTA right
+2. Portfolio — minimal, name left, links right
+3. Documentation — version selector, search, hierarchical
+4. E-commerce — categories, cart icon, account
+5. Creative — unconventional layout, animated hover
+
+### 🧩 Composition Axis
+1. Site-wide sticky header nav
+2. Documentation top bar
+3. Dashboard header with user menu
+4. Landing page transparent overlay nav
+5. Mobile app bottom tab bar
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Header
+fixed top bar with backdrop-blur-xl on dark bg. Logo left, nav links center, CTA button right. Active link has animated underline (brand-color) that slides between links. Scroll: bar background becomes more opaque. Mobile: hamburger triggers glass sidebar.
+
+### Recipe 2: Sliding Tab Bar
+horizontal tabs with active indicator that slides underneath active tab (layout animation, spring physics). Tabs change content below. Active tab text brightens. Clean, app-like navigation pattern.
+
+### Recipe 3: Collapsing Scroll Nav
+full navbar on page load (logo, links, CTA). On scroll down: collapses to compact (logo centered, hamburger, smaller). Scroll up: re-expands. Transition with height/opacity springs. Elegant, responsive.
+
+### Recipe 4: Bottom Tab Bar
+mobile-fixed bottom bar with 4-5 icon tabs. Active icon enlarges + fills with brand color. Inactive: outlined muted icons. Tab switch: icon pops with spring scale. Active indicator dot below. Safe-area aware. Glass background.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Site header on every page**
+- **Mobile nav drawer**
+- **App top bar**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Navigation Menus:
+
+- `components/buttons.md` — Buttons
+- `components/avatars.md` — Avatars
+- `components/badges.md` — Badges
+- `components/dropdowns.md` — Dropdowns
+- `components/icons.md` — Icons
+- `components/links.md` — Links
+

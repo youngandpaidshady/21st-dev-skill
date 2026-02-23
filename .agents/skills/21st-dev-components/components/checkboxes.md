@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 40 analyzed Checkboxes implementations:
 
@@ -209,3 +209,84 @@ When generating Checkboxes components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Checkboxes component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Standard label-right checkbox
+2. Card-select (entire card is checkbox)
+3. Checkbox group vertical list
+4. Checkbox group horizontal chips
+5. Checkbox with nested description
+
+### 🎨 Surface Axis
+1. Rounded square with brand-color fill
+2. Circular toggle (radio-style)
+3. Outlined with animated SVG checkmark
+4. Frosted glass container
+5. Solid dark with glow on checked
+
+### ⚡ Motion Axis
+1. SVG checkmark draws on with stroke-dashoffset
+2. Spring scale pop on check (1.0 → 1.2 → 1.0)
+3. Background color fills from center outward
+4. Label text strike-through animation on check
+5. Bounce of checkbox container on state change
+
+### 🎭 Mood Axis
+1. Minimal system — small, clean, no fuss
+2. Playful — large, round, colorful, bouncy
+3. Task management — strikethrough text, completion feel
+4. Enterprise form — precise, label-heavy, grouped
+5. Creative — custom SVG marks (star, heart, etc.)
+
+### 🧩 Composition Axis
+1. Form field in settings page
+2. Todo list item toggle
+3. Multi-select filter options
+4. Permission/consent checklist
+5. Feature comparison check column
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Draw Check
+rounded-md checkbox with SVG checkmark that draws itself on via stroke-dashoffset animation (300ms). Background fills with brand-color via scale transition from center. Unchecking reverses both animations. Spring bounce of container on change.
+
+### Recipe 2: Card Select
+entire card becomes selectable checkbox. Checked state: brand-color border + subtle background tint + check icon in corner. Uncheck: default border. Card lifts on hover. Clean for multi-select product choices.
+
+### Recipe 3: Glow Toggle
+dark checkbox with no border. Checked state: box fills with brand color AND emits box-shadow glow. Checkmark appears via scale-in. Glow pulses once on initial check. Unchecked shows subtle inner-shadow.
+
+### Recipe 4: Strikethrough Task
+checkbox next to task text. On check: checkmark draws SVG path, text animates strikethrough from left to right, text fades to 50% opacity. Spring physics on the checkbox scale. Satisfying 'completion' feel.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Forms**
+- **Settings**
+- **Todo lists**
+- **Filter panels**
+- **Table row selection**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Checkboxes:
+
+- `components/forms.md` — Forms
+- `components/cards.md` — Cards
+

@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 38 analyzed Carousels implementations:
 
@@ -271,3 +271,86 @@ When generating Carousels components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Carousels component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Full-width single slide
+2. Multi-item visible strip
+3. Centered mode (active slide larger)
+4. Vertical carousel
+5. Thumbnail navigation row below
+
+### 🎨 Surface Axis
+1. Glass slides on dark background
+2. Full-bleed image slides with overlay
+3. Card-based slides with shadows
+4. Minimal text-only slides
+5. Video slides with poster frames
+
+### ⚡ Motion Axis
+1. Snap scroll with spring momentum
+2. Parallax layers within slides
+3. Scale active slide, shrink adjacents
+4. Crossfade transitions between slides
+5. 3D carousel (rotateY around axis)
+
+### 🎭 Mood Axis
+1. Product showcase — image hero, dots indicator
+2. Testimonial slider — centered quote, avatar
+3. Portfolio gallery — full-bleed, minimal chrome
+4. Feature walkthrough — illustration + text, arrows
+5. News ticker — compact, auto-advancing, text-only
+
+### 🧩 Composition Axis
+1. Hero section main visual
+2. Product image gallery
+3. Testimonial section slider
+4. Feature tour walkthrough
+5. Team member showcase
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Slider
+Embla carousel with frosted-glass slides. Active slide is full opacity and scale-100, adjacent slides dim to 60% and scale-95. Snap transition with spring physics. Navigation dots below with active dot expanding to pill shape. Arrow buttons with magnetic hover.
+
+### Recipe 2: 3D Ring
+slides arranged in a 3D circular ring (rotateY). Auto-rotates slowly. Click/drag to spin. Active slide faces camera at full opacity. Others recede with perspective. Reflection effect below the ring.
+
+### Recipe 3: Parallax Hero
+full-width carousel where each slide has layered elements (bg image, mid text, fg decoration) that move at different parallax speeds during transition. Crossfade background, slide-in text. Auto-advance 5s with progress bar.
+
+### Recipe 4: Vertical Story
+full-height vertical snap carousel (like Instagram stories). Each slide is a full-viewport section. Scroll-snap-type: y mandatory. Progress bars at top showing position. Swipe gesture support.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Product gallery**
+- **Testimonial slider**
+- **Portfolio showcase**
+- **Onboarding**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Carousels:
+
+- `components/cards.md` — Cards
+- `components/images.md` — Images
+- `components/testimonials.md` — Testimonials
+- `components/buttons.md` — Buttons
+- `components/paginations.md` — Paginations
+

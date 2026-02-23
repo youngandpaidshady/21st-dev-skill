@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 35 analyzed Calendars implementations:
 
@@ -247,3 +247,85 @@ When generating Calendars components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Calendars component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Month grid (7-column)
+2. Week strip horizontal scroll
+3. Year overview heatmap grid
+4. Agenda list view
+5. Dual month side-by-side
+
+### 🎨 Surface Axis
+1. Dark card with cell hover highlights
+2. Glass container with frosted day cells
+3. Minimal outlined grid, no fills
+4. Gradient accent on selected range
+5. Color-coded event dot indicators
+
+### ⚡ Motion Axis
+1. Month slide-transition left/right with AnimatePresence
+2. Day cell pop-scale on select
+3. Range selection gradient sweep
+4. Today indicator pulse glow
+5. Hover cell lift with shadow
+
+### 🎭 Mood Axis
+1. Dashboard — compact, data-dense, monospace dates
+2. Elegant planner — serif month name, gold today ring
+3. Minimal — thin lines, lots of space, subtle
+4. Colorful — each month a different hue, playful
+5. Corporate — strict grid, brand-color accent only
+
+### 🧩 Composition Axis
+1. Date picker dropdown content
+2. Dashboard widget panel
+3. Full-page schedule view
+4. Inline form field calendar
+5. Sidebar mini-calendar
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Planner
+frosted-glass card container. Day cells have border-white/5. Hover cell fills with white/10 and lifts slightly. Selected day has brand-color ring + glow. Month transitions slide left/right with crossfade. Today cell has pulsing dot.
+
+### Recipe 2: Heatmap Year
+GitHub-style contribution grid. 52 columns × 7 rows of small colored squares. Color intensity maps to event density. Hover shows tooltip with count. Scroll-triggered stagger-in animation for squares.
+
+### Recipe 3: Agenda Stream
+vertical list of dated cards. Each card shows day name, date, and event list. Cards stagger-in on mount. Active day card is elevated with brand border. Clean, readable, lots of whitespace.
+
+### Recipe 4: Dual Panel
+two months side-by-side for range selection. Navigating months slides both panels together. Range fill uses gradient between start and end. Day cells scale on hover. Clean dark theme.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Scheduling app**
+- **Dashboard**
+- **Date picker dropdown**
+- **Booking flow**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Calendars:
+
+- `components/date-pickers.md` — Date Pickers
+- `components/popovers.md` — Popovers
+- `components/cards.md` — Cards
+- `components/forms.md` — Forms
+

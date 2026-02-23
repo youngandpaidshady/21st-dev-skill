@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 37 analyzed Accordions implementations:
 
@@ -235,3 +235,85 @@ When generating Accordions components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Accordions component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Stacked vertical panels
+2. Side-by-side split (trigger left, content right)
+3. Timeline-style with vertical connector line
+4. Nested accordion tree
+5. Horizontal accordion (panels expand sideways)
+
+### 🎨 Surface Axis
+1. Glass card with backdrop-blur-xl and border-white/10
+2. Matte dark with noise-grain texture overlay
+3. Gradient-fill panels that shift hue on open
+4. Outlined wireframe with dashed borders
+5. Neumorphic soft-shadow inset panels
+
+### ⚡ Motion Axis
+1. Spring-physics height expansion (stiffness: 200, damping: 20)
+2. Content fade-up with staggered children (0.05s delay each)
+3. Accordion trigger rotates chevron with overshoot spring
+4. Collapse with scale-Y origin-top compression
+5. Content slides in from the right on expand
+
+### 🎭 Mood Axis
+1. Clinical dashboard — monospaced labels, tight spacing
+2. Playful — rounded-2xl, pastel accents, bouncy springs
+3. Luxurious — gold accent lines, serif headings, slow easing
+4. Brutal — sharp corners, high contrast, red/black
+5. Minimal zen — single-weight lines, massive whitespace
+
+### 🧩 Composition Axis
+1. Standalone FAQ block
+2. Nested inside a settings panel
+3. Sidebar navigation with expanding sections
+4. Full-width feature explainer
+5. Card-contained with header and footer
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Cascade
+stacked frosted-glass panels on a dark gradient background. Each panel has a 1px animated border-gradient. On expand, content fades in with staggered children. Trigger has a rotating chevron with spring overshoot. Active panel glows with brand-color box-shadow.
+
+### Recipe 2: Timeline Accordion
+vertical connector line on the left with circular nodes at each trigger. Expanding a node reveals content that slides in from the right. Nodes pulse with a subtle scale animation when hovered. Active node fills with brand color.
+
+### Recipe 3: Brutal Stack
+high-contrast black/white panels with 3px solid borders. No border-radius. Content appears instantly with a glitch-stutter effect. Triggers use uppercase monospace text. Active panel inverts colors (white on black).
+
+### Recipe 4: Floating Cards
+each accordion item is a separate elevated card with generous spacing. Cards lift (translateY -4px + shadow increase) on hover. Content expands with spring physics. Inactive cards dim to 60% opacity when one is active.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **FAQ page**
+- **Settings panel**
+- **Documentation**
+- **Product details**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Accordions:
+
+- `components/cards.md` — Cards
+- `components/forms.md` — Forms
+- `components/inputs.md` — Inputs
+- `components/icons.md` — Icons
+

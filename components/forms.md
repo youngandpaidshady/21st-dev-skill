@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 60 analyzed Forms implementations:
 
@@ -52,7 +52,7 @@ npm install @hookform/resolvers @mynaui/icons-react @radix-ui/react-accordion @r
 
 | Dependency | Purpose |
 |---|---|
-| `@hookform/resolvers` | Utility |
+| `@hookform/resolvers` | Form state management |
 | `@mynaui/icons-react` | Utility |
 | `@radix-ui/react-accordion` | Headless accessible primitives |
 | `@radix-ui/react-avatar` | Headless accessible primitives |
@@ -83,7 +83,7 @@ npm install @hookform/resolvers @mynaui/icons-react @radix-ui/react-accordion @r
 | `radix-ui` | Headless accessible primitives |
 | `react-aria-components` | Utility |
 | `react-day-picker` | Utility |
-| `react-dropzone` | Utility |
+| `react-dropzone` | Drag-and-drop file handling |
 | `react-hook-form` | Form state management |
 | `react-icons` | Utility |
 | `sonner` | Toast notifications |
@@ -349,23 +349,30 @@ two-column layout on dark background. Inputs have subtle border, brand-color glo
 ### Recipe 4: Inline Validator
 single-column form with real-time validation. Valid fields show green checkmark icon. Invalid: red border + shake + error message fades in. Labels float above inputs on focus. Submit disabled until all fields valid. Password strength meter included.
 
-## 11. 🌀 Chaos Modifiers — Stackable Enhancement Layers
+## 11. 🌀 Chaos Modifiers
 
-> Pick 1-3 modifiers to layer on top of any recipe or DNA combination. These add unique character without changing the core design.
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
 
-1. **Particle trail on hover** — tiny dots follow cursor across the surface
-2. **Scan-line overlay** — 1px horizontal lines at 5% opacity, animate downward
-3. **Noise grain texture** — SVG feTurbulence at 3% opacity baked into background
-4. **RGB chromatic split** — 2px offset red/blue channels on entrance animation
-5. **Glow pulse** — subtle box-shadow breathes between 0.2 and 0.4 opacity on a 3s loop
-6. **Border gradient animation** — conic-gradient rotates 360° around the border continuously
-7. **Holographic sheen** — linear-gradient at 75° sweeps across on hover, pearl-to-transparent
-8. **Magnetic cursor warp** — element subtly tilts toward cursor within 200px attract radius
-9. **Glitch micro-stutter** — 50ms transform jitter on entrance, then settle
-10. **Frosted edge bleed** — backdrop-blur fades from 12px to 0px at edges
-11. **Shadow elevation shift** — box-shadow Y-offset animates from 4px to 12px on hover
-12. **Dot matrix underlay** — repeating-radial-gradient dots at 2% opacity behind content
-13. **Typewriter reveal** — text characters appear one-by-one with a blinking cursor
-14. **Heat distortion** — subtle CSS perspective skew that wobbles on scroll
-15. **Neon flicker** — opacity pulses between 0.85 and 1.0 rapidly twice on entrance
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Auth pages**
+- **Settings**
+- **Contact page**
+- **Checkout**
+- **Onboarding**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Forms:
+
+- `components/inputs.md` — Inputs
+- `components/buttons.md` — Buttons
+- `components/checkboxes.md` — Checkboxes
+- `components/selects.md` — Selects
+- `components/radio-groups.md` — Radio Groups
+- `components/text-areas.md` — Text Areas
 

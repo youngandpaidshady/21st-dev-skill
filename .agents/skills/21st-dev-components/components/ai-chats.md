@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 20 analyzed AI Chats implementations:
 
@@ -245,3 +245,85 @@ When generating AI Chats components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a AI Chats component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. Classic message bubbles (alternating left/right)
+2. Terminal-style monospace log
+3. Card-based message blocks in a single column
+4. Split-screen (user left, AI right)
+5. Threaded conversation with indented replies
+
+### 🎨 Surface Axis
+1. Frosted glass bubbles on dark void background
+2. Outlined message cards with gradient borders
+3. Solid matte bubbles with subtle inner shadows
+4. Holographic shimmer on AI messages
+5. Paper-texture with handwritten font feel
+
+### ⚡ Motion Axis
+1. Messages slide-up with spring from bottom
+2. AI response types character-by-character (typewriter)
+3. Thinking indicator pulses with 3-dot bounce
+4. Message entrance with scale-from-zero pop
+5. Smooth scroll-to-bottom on new message with easing
+
+### 🎭 Mood Axis
+1. Futuristic command center — neon accents, scan-lines
+2. Friendly assistant — rounded bubbles, warm colors, emoji
+3. Corporate professional — clean lines, brand colors only
+4. Cyberpunk terminal — green-on-black, matrix rain background
+5. Minimalist — whisper-thin borders, lots of breathing room
+
+### 🧩 Composition Axis
+1. Full-page chat application
+2. Popover chat widget (bottom-right)
+3. Embedded in a dashboard panel
+4. Slide-out drawer from right edge
+5. Modal dialog overlay
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Void Terminal
+dark (#0a0a0a) background with monospace font. Messages appear as terminal log entries with timestamp prefixes. AI responses type character-by-character with a blinking block cursor. Input area has a '>' prompt prefix with a pulsing green caret.
+
+### Recipe 2: Glass Messenger
+frosted glass message bubbles floating on a gradient mesh background. User messages align right with brand-color tint, AI messages align left with white/10 tint. Each message pops in with scale spring. Typing indicator shows 3 glass dots bouncing in sequence.
+
+### Recipe 3: Neon Thread
+messages stack in a single column with a glowing vertical line connecting them. Each message has a small avatar node on the line. AI messages have animated gradient borders. New messages slide up with a neon trail effect.
+
+### Recipe 4: Paper Chat
+warm cream background (#faf8f5), messages in handwriting-style font on card-stock textured bubbles. Subtle paper fold shadow on each message. Messages fade-drift in from below. Input area styled as a torn-paper edge.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Chat application**
+- **Support widget**
+- **Dashboard assistant**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with AI Chats:
+
+- `components/inputs.md` — Inputs
+- `components/buttons.md` — Buttons
+- `components/avatars.md` — Avatars
+- `components/scroll-areas.md` — Scroll Areas
+- `components/spinner-loaders.md` — Spinner Loaders
+

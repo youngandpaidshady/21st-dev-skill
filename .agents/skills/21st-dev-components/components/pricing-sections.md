@@ -8,7 +8,7 @@
 
 ---
 
-## 1. Core Techniques (Observed in Real Components)
+## 1. Core Techniques
 
 The following techniques were found across the 56 analyzed Pricing Sections implementations:
 
@@ -262,3 +262,86 @@ When generating Pricing Sections components:
 3. **Micro-interactions** — hover states, focus rings, active scales, entrance animations
 4. **Dark mode first** — design for dark backgrounds, add light mode as enhancement
 5. **Production-ready** — TypeScript strict, accessible, responsive, performant
+
+---
+
+## 9. 🧬 Generative DNA — Randomization Matrix
+
+> **How to use:** When generating a Pricing Sections component, pick ONE option from EACH axis below to create a unique combination. Never use the same combination twice.
+
+### 📐 Layout Axis
+1. 3-column plan comparison cards
+2. Horizontal toggle (monthly/yearly) + cards
+3. Single featured plan spotlight
+4. Comparison table matrix
+5. Slider-based custom plan builder
+
+### 🎨 Surface Axis
+1. Glass cards with border-white/10, featured card border-brand
+2. Dark cards with gradient featured card
+3. Outlined cards with shadow on featured
+4. Full-bleed gradient background with card overlay
+5. Alternating light/dark card scheme
+
+### ⚡ Motion Axis
+1. Price toggle: numbers flip/morph when switching billing
+2. Featured card scales slightly larger
+3. Scroll-triggered card stagger entrance
+4. Hover: card lifts with shadow bloom
+5. CTA button magnetic + glow on featured
+
+### 🎭 Mood Axis
+1. SaaS — monthly/yearly toggle, feature list, clear CTAs
+2. Enterprise — custom plan, contact sales, enterprise features
+3. Creator — single plan, simple, trust badges, early supporter
+4. Startup — generous free tier, upgrade path clarity
+5. Premium — gold/black, VIP feel, exclusive language
+
+### 🧩 Composition Axis
+1. Dedicated pricing page
+2. Landing page pricing preview section
+3. Settings upgrade modal
+4. Checkout plan selection step
+5. In-app upgrade prompt
+
+## 10. 🎲 Spawn Recipes — Ready-to-Build Blueprints
+
+> Each recipe is a complete design brief. Pick one as a starting point, then apply Chaos Modifiers (Section 11) to make it unique.
+
+### Recipe 1: Glass Tiers
+3 glass cards side by side. Center card (recommended) is slightly larger, has gradient border animation, 'Most Popular' badge with shimmer. All cards: plan name, price (text-5xl), billing period, feature list with checkmarks, CTA button. Price morphs on monthly/yearly toggle. CTAs have magnetic hover.
+
+### Recipe 2: Dark Premium
+dark background, 3 cards. Enterprise card (center) has gold gradient border + glow. Price count-up animation on scroll. Feature list with green checkmarks and red X marks. Toggle switch for billing period. Cards stagger-in. Trust badges below: '14-day free trial' etc.
+
+### Recipe 3: Comparison Matrix
+table format. Plans as columns, features as rows. Checkmarks/X/values in cells. Recommended column highlighted with brand-color header + subtle column glow. Sticky column headers on scroll. Row hover highlights. CTA buttons at column bottom.
+
+### Recipe 4: Custom Builder
+single card with slider controls. Adjust users/storage/features with range sliders. Price calculates dynamically and animates on change. Real-time feature summary list. Single CTA button. Glass card on gradient mesh background. Premium, interactive feel.
+
+## 11. 🌀 Chaos Modifiers
+
+> Stack 1-3 Chaos Modifiers from the **master SKILL.md** to add unique character. See the full list of 15 modifiers with CSS/JS implementation details there.
+
+---
+
+## 12. 📍 When to Use — Page Context
+
+This component appears in these page types:
+
+- **Landing page pricing**
+- **Pricing page**
+- **Upgrade modal**
+
+## 13. 🔗 Composes With
+
+Load these companion blueprints when building with Pricing Sections:
+
+- `components/cards.md` — Cards
+- `components/buttons.md` — Buttons
+- `components/badges.md` — Badges
+- `components/toggles.md` — Toggles
+- `components/comparisons.md` — Comparisons
+- `components/tabs.md` — Tabs
+
